@@ -1,14 +1,9 @@
-# Last updated: 4/19/2026, 11:24:13 PM
+# Last updated: 11/29/2026, 3:18:36 AM
 class Solution:
-    def twoSum(self, nums: List[int], target: int) -> List[int]:
+    def twoSum(self, nums: list[int], target: int) -> list[int]:
 
-        nums_dict = {}
-        for i, num1 in enumerate(nums):
-            num2 = target - num1
-
-            if num2 in nums_dict:
-                return [nums_dict[num2], i] 
-
-            nums_dict[num1] = i
-                
-        
+        seen = {}
+        for i, num in enumerate(nums):
+            if (target-num) in seen:
+                return [seen[target-num], i]
+            seen[num] = i

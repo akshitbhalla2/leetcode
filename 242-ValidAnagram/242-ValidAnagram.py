@@ -1,32 +1,16 @@
-# Last updated: 4/19/2026, 11:23:19 PM
-from collections import Counter
+# Last updated: 11/29/2026, 3:27:28 AM
 class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
 
-        s_count = Counter(s)
-        t_count = Counter(t)
+        if len(s) != len(t):
+            return False
 
-        if s_count == t_count:
-            return True
-        
-        return False
+        count = {}
 
-        # s = s.split("")
-        # s.sort()
-        
-        # t = t.split("")
-        # t.sort()
+        for c in s:
+            count[c] = count.get(c, 0) + 1
 
-        # print("#", s)
-        # print("#", t)
+        for c in t:
+            count[c] = count.get(c, 0) - 1
 
-        # s = "".join(s)
-        # t = "".join(t)
-
-        # print("@", s)
-        # print("@", t)
-
-        # if s == t:
-        #     return True
-        
-        # return False
+        return all(count[c] == 0 for c in count)

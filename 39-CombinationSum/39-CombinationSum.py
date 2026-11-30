@@ -1,21 +1,23 @@
-# Last updated: 4/19/2026, 11:24:01 PM
+# Last updated: 11/29/2026, 3:01:04 AM
 class Solution:
-    def combinationSum(self, candidates: List[int], target: int) -> List[List[int]]:
-        
-        def backtrack(remain, combo, start):
-            if remain == 0:
-                result.append(list(combo))
-                return
-            elif remain < 0:
-                return
-
-            for i in range(start, len(candidates)):
-                combo.append(candidates[i])
-                backtrack(remain - candidates[i], combo, i)
-                combo.pop()
+    def combinationSum(self, candidates: list[int], target: int) -> list[list[int]]:
 
         result = []
-        candidates.sort() 
-        backtrack(target, [], 0)
+        subset = []
 
+        def dfs(i):
+            if sum(subset) == target:
+                result.append(subset.copy())
+                return
+
+            if (i == len(candidates)) or (sum(subset) > target):
+                return
+
+            subset.append(candidates[i])
+            dfs(i)
+
+            subset.pop()
+            dfs(i + 1)
+
+        dfs(0)
         return result

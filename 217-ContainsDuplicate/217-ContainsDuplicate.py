@@ -1,12 +1,11 @@
-# Last updated: 4/19/2026, 11:23:22 PM
+# Last updated: 11/29/2026, 3:08:15 AM
 class Solution:
-    def containsDuplicate(self, nums: List[int]) -> bool:
-        
-        from collections import Counter
+    def containsDuplicate(self, nums: list[int]) -> bool:
 
-        freq = Counter(nums)
+        seen = set()
+        for num in nums:
+            if num in seen:
+                return True
+            seen.add(num)
 
-        if len(freq) == len(nums):
-            return False
-
-        return True
+        return False
