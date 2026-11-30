@@ -1,52 +1,28 @@
-# Last updated: 4/19/2026, 11:23:25 PM
+# Last updated: 11/29/2026, 9:38:52 PM
+
 class Solution:
     def numIslands(self, grid: List[List[str]]) -> int:
 
-        rows = len(grid)
-        columns = len(grid[0])
+        rows, cols = len(grid), len(grid[0])
 
-        graph = {}
-        for r in range(rows):
-            for c in range(columns):
-                if grid[r][c] == "1":
-                    graph[(r, c)] = []
-        
-        for r in range(rows):
-            for c in range(1, columns):
-                if (grid[r][c-1] == "1") and (grid[r][c] == "1"):
-                    graph[(r, c-1)].append((r, c))
-                    graph[(r, c)].append((r, c-1))
+        def dfs(r, c):
+            if (r < 0) or (r == rows) or (c < 0) or (c == cols) or (grid[r][c] == "0"):
+                return
 
-        for r in range(1, rows):
-            for c in range(columns):
-                if (grid[r-1][c] == "1") and (grid[r][c] == "1"):
-                    graph[(r-1, c)].append((r, c))
-                    graph[(r, c)].append((r-1, c))
-            
-        def dfs(graph, node):
+            grid[r][c] = "0"
 
-            visited = set()
-
-            def explore(graph, node):
-                
-                visited.add(node)
-
-                for neighbor in graph[node]:
-                    if neighbor not in visited:
-                        explore(graph, neighbor)
-
-            explore(graph, node)
-            
-            return visited
+            dfs(r - 1, c)
+            dfs(r + 1, c)
+            dfs(r, c - 1)
+            dfs(r, c + 1)
 
         count = 0
-        visited_all = set()
-        for node in graph:
-            if node not in visited_all:
+        for r in range(rows):
+            for c in range(cols):
+                if grid[r][c] == "0":
+                    continue
+
+                dfs(r, c)
                 count += 1
-                visited = dfs(graph, node)
-                visited_all = visited_all.union(visited)
 
         return count
-
-        
