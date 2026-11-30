@@ -1,13 +1,29 @@
-# Last updated: 4/19/2026, 11:23:14 PM
+# Last updated: 11/30/2026, 1:17:18 AM
 class Solution:
-    def countBits(self, n: int) -> List[int]:
+    def countBits(self, n: int) -> list[int]:
 
-        from collections import Counter
+        # return [bin(i).count("1") for i in range(n+1)]
 
-        ans = []
-        for i in range(0, n+1):
-            v = Counter(bin(i)[2:])["1"]
-            ans.append(v)
+        # sums = []
+        # for i in range(n + 1):
+        #     count = 0
+        #     num = i
 
-        return ans
-        
+        #     while num:
+        #         num &= (num - 1)
+        #         count += 1
+
+        #     sums.append(count)
+
+        # return sums
+
+        dp = [0] * (n + 1)
+        sub = 1
+
+        for i in range(1, n + 1):
+            if sub * 2 == i:
+                sub = i
+
+            dp[i] = dp[i - sub] + 1
+
+        return dp

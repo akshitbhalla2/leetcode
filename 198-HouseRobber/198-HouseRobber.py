@@ -1,28 +1,19 @@
-# Last updated: 4/19/2026, 11:23:26 PM
+# Last updated: 11/30/2026, 2:19:53 AM
 class Solution:
-    def rob(self, nums: List[int]) -> int:
-        
-        size = len(nums)
+    def rob(self, nums: list[int]) -> int:
 
-        if size == 1:
+        if len(nums) == 1:
             return nums[0]
 
-        if size == 2:
-            return max(nums)
+        if len(nums) == 2:
+            return max(nums[0], nums[1])
 
-        if size == 3:
-            return max(nums[0] + nums[2], nums[1])
-        
-        dp = [0] * size
-        
-        for i in range(2):
-            dp[i] = nums[i]
-                
-        dp[2] = dp[0] + nums[2]
-        
-        for i in range(3, size):
-            dp[i] = max(dp[i-2], dp[i-3]) + nums[i]
-            
-        return max(dp)
+        prv = nums[0]
+        cur = max(nums[0], nums[1])
+
+        for i in range(2, len(nums)):
+            prv, cur = cur, max(cur, nums[i] + prv)
+
+        return cur
 
 
