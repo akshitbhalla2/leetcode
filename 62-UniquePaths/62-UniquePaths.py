@@ -1,25 +1,15 @@
-# Last updated: 4/19/2026, 11:23:53 PM
+# Last updated: 11/30/2026, 11:19:37 PM
 class Solution:
     def uniquePaths(self, m: int, n: int) -> int:
 
-        matrix = [[0 for j in range(n)] for i in range(m)]
+        grid = [[0 for c in range(n)] for r in range(m)]
 
-        matrix[0][0] = 1
+        for r in range(m):
+            for c in range(n):
+                if (r == 0) or (c == 0):
+                    grid[r][c] = 1
+                else:
+                    grid[r][c] = grid[r - 1][c] + grid[r][c - 1]
 
-        for j in range(1, n):
-            matrix[0][j] = 1
-
-        for i in range(1, m):
-            matrix[i][0] = 1
-
-        for i in range(1, m):
-            for j in range(1, n):
-                matrix[i][j] = matrix[i][j-1] + matrix[i-1][j] 
-
-        return matrix[m-1][n-1] 
-
-
-
-
-
+        return grid[m - 1][n - 1]
 

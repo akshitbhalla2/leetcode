@@ -1,0 +1,29 @@
+# 63. Unique Paths II
+
+**Difficulty:** Medium<br>
+[View on LeetCode](https://leetcode.com/problems/unique-paths-ii/)
+
+---
+
+A robot moves from the top-left to the bottom-right of a grid, moving only
+right or down. Cells marked `1` contain obstacles and cells marked `0` are
+open. Return the number of paths that avoid all obstacles.
+
+**Example 1:**
+
+```
+Input: obstacleGrid = [[0,0,0],[0,1,0],[0,0,0]]
+Output: 2
+```
+
+**Example 2:**
+
+```
+Input: obstacleGrid = [[0,1],[0,0]]
+Output: 1
+```
+
+**Constraints:**
+
+- `1 <= obstacleGrid.length, obstacleGrid[i].length <= 100`
+- `obstacleGrid[i][j]` is `0` or `1`.
