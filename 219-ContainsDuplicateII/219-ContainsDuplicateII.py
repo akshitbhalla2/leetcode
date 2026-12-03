@@ -24,3 +24,18 @@ class Solution:
                 window.remove(nums[i - k])
 
         return False
+
+        # # For a circular array:
+        # n = len(nums)
+        # last_seen = {}
+
+        # for i, num in enumerate(nums):
+        #     if num in last_seen:
+        #         j = last_seen[num]
+
+        #         if min(i - j, n - (i - j)) <= k:
+        #             return True
+
+        #     last_seen[num] = i
+
+        # return False
