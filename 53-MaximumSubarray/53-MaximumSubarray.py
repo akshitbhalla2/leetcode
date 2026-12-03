@@ -1,4 +1,4 @@
-# Last updated: 12/2/2026, 2:31:00 AM
+# Last updated: 12/3/2026, 1:49:22 AM
 class Solution:
     def maxSubArray(self, nums: list[int]) -> int:
 
@@ -14,6 +14,8 @@ class Solution:
         for num in nums[1:]:
             current = max(num, current + num)
             maximum = max(maximum, current)
+
+        return maximum
 
         # current = maximum = nums[0]
 
@@ -33,6 +35,68 @@ class Solution:
 
         # return nums[best_start:best_end + 1]
 
-        return maximum
+
+        # def dfs(left, right):
+        #     if left == right:
+        #         return nums[left]
+
+        #     mid = (left + right) // 2
+
+        #     left_max = dfs(left, mid)
+        #     right_max = dfs(mid + 1, right)
+
+        #     # Maximum suffix of left half
+        #     curr = 0
+        #     left_suffix = float('-inf')
+        #     for i in range(mid, left - 1, -1):
+        #         curr += nums[i]
+        #         left_suffix = max(left_suffix, curr)
+
+        #     # Maximum prefix of right half
+        #     curr = 0
+        #     right_prefix = float('-inf')
+        #     for i in range(mid + 1, right + 1):
+        #         curr += nums[i]
+        #         right_prefix = max(right_prefix, curr)
+
+        #     return max(left_max, right_max, left_suffix + right_prefix)
+
+        # return dfs(0, len(nums) - 1)
 
 
+        # def dfs(left, right):
+        #     if left == right:
+        #         return nums[left], left, right
+
+        #     mid = (left + right) // 2
+
+        #     left_result = dfs(left, mid)
+        #     right_result = dfs(mid + 1, right)
+
+        #     # Maximum suffix of left half
+        #     curr = 0
+        #     left_suffix = float('-inf')
+        #     suffix_start = mid
+        #     for i in range(mid, left - 1, -1):
+        #         curr += nums[i]
+        #         if curr > left_suffix:
+        #             left_suffix = curr
+        #             suffix_start = i
+
+        #     # Maximum prefix of right half
+        #     curr = 0
+        #     right_prefix = float('-inf')
+        #     prefix_end = mid + 1
+        #     for i in range(mid + 1, right + 1):
+        #         curr += nums[i]
+        #         if curr > right_prefix:
+        #             right_prefix = curr
+        #             prefix_end = i
+
+        #     cross_result = (left_suffix + right_prefix, suffix_start, prefix_end)
+
+        #     return max(left_result, right_result, cross_result)
+
+        # max_sum, start, end = dfs(0, len(nums) - 1)
+
+        # return nums[start:end + 1]
