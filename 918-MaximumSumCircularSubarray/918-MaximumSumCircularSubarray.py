@@ -6,6 +6,9 @@ class Solution:
         # Circular array property:
         # next element of nums[i] is nums[(i + 1) % n]
         # previous element of nums[i] is nums[(i - 1 + n) % n]
+        # d elements after nums[i] is nums[(i + d) % n]
+        # d elements before nums[i] is nums[(i - d + n) % n]
+        # circular distance between nums[i] and nums[j] is min(abs(i - j), n - abs(i - j))
 
         # Observations:
         # Either the solution array will wrap or it will not wrap.
