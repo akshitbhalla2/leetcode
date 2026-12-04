@@ -1,37 +1,19 @@
-# Last updated: 4/19/2026, 11:23:09 PM
-from collections import Counter
+# Last updated: 12/4/2026, 1:14:18 AM
 
 class Solution:
     def characterReplacement(self, s: str, k: int) -> int:
-        
-        size = len(s)
 
+        max_length = 0
         left = 0
-        right = 0
-        
-        result = 0
-        # max_freq = 0  
+        freq = {}
 
-        count = Counter()
+        for right, char in enumerate(s):
+            freq[char] = 1 + freq.get(char, 0)
 
-        while right < size:
-
-            char = s[right] 
-            count[char] += 1
-
-            max_freq = max(count.values())
-            # max_freq = max(max_freq, count[char])
-            
-            window_size = right - left + 1
-            num_updates = window_size - max_freq
-
-            if num_updates <= k:
-                result = max(result, window_size)
-            else:
-                char = s[left]
-                count[char] -= 1
+            while (right - left + 1) - max(freq.values()) > k:
+                freq[s[left]] -= 1
                 left += 1
 
-            right += 1
+            max_length = max(max_length, right - left + 1)
 
-        return result
+        return max_length

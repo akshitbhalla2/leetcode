@@ -65,6 +65,7 @@ def validate_readme(readme, problem_id, folder_title=None):
     elif heading:
         title_slug = re.sub(r"[^a-z0-9\s-]", "", heading.group(2).lower())
         title_slug = re.sub(r"\s+", "-", title_slug.strip())
+        title_slug = re.sub(r"-+", "-", title_slug)
         if title_slug != problem_url.group(1).lower():
             errors.append(f"{label}: LeetCode link does not match the README title")
 

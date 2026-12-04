@@ -1,20 +1,11 @@
-# Last updated: 4/19/2026, 11:24:05 PM
+# Last updated: 12/4/2026, 2:44:02 AM
 class Solution:
-    def removeDuplicates(self, nums: List[int]) -> int:
+    def removeDuplicates(self, nums: list[int]) -> int:
 
-        size = len(nums)
+        left = 0
+        for right in range(len(nums)):
+            if nums[left] != nums[right]:
+                left += 1
+                nums[left] = nums[right]
 
-        if size < 2:
-            return size
-
-        i = 0
-        j = 1
-
-        while j < size:
-            if nums[i] == nums[j]:
-                j += 1
-            else:
-                i += 1
-                nums[i] = nums[j]
-
-        return i+1
+        return left + 1

@@ -1,20 +1,16 @@
-# Last updated: 4/19/2026, 11:24:12 PM
+# Last updated: 12/3/2026, 10:43:11 PM
 class Solution:
     def lengthOfLongestSubstring(self, s: str) -> int:
-        
-        n = len(s)
+
         max_length = 0
-        char_map = {}
         left = 0
-        
-        for right in range(n):
-            
-            if (s[right] not in char_map) or (char_map[s[right]] < left):
-                max_length = max(max_length, right - left + 1)
-            
-            else:
-                left = char_map[s[right]] + 1
-                
-            char_map[s[right]] = right
-        
+
+        index = {}
+        for right, char in enumerate(s):
+            if (char in index) and (index[char] >= left):
+                left = index[char] + 1
+
+            index[char] = right
+            max_length = max(max_length, right - left + 1)
+
         return max_length
