@@ -1,3 +1,10 @@
+# 303. Range Sum Query - Immutable
+
+**Difficulty:** Easy<br>
+[View on LeetCode](https://leetcode.com/problems/range-sum-query-immutable/)
+
+---
+
 Given an integer array nums, handle multiple queries of the following type:
 
 
