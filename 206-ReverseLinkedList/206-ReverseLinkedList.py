@@ -14,7 +14,7 @@ class Solution:
         cur = head
         nxt = cur.next
 
-        while nxt != None:
+        while nxt:
             cur.next = prv
             prv = cur
             cur = nxt
