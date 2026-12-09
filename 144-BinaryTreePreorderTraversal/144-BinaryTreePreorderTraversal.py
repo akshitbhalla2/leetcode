@@ -1,4 +1,4 @@
-# Last updated: 4/19/2026, 11:23:37 PM
+# Last updated: 12/8/2026, 1:08:36 AM
 # Definition for a binary tree node.
 # class TreeNode:
 #     def __init__(self, val=0, left=None, right=None):
@@ -6,17 +6,22 @@
 #         self.left = left
 #         self.right = right
 class Solution:
-    def preorderTraversal(self, root: Optional[TreeNode]) -> List[int]:
+    def preorderTraversal(self, root: TreeNode | None) -> list[int]:
 
-        results = []
+        # inorder    : left, root, right
+        # pre-order  : root, left, right
+        # post-order : left, right, root
+
+        result = []
 
         def traverse(node):
-            if node:
-                results.append(node.val)
-                traverse(node.left)
-                traverse(node.right)
+            if not node:
+                return
+
+            result.append(node.val)
+            traverse(node.left)
+            traverse(node.right)
 
         traverse(root)
 
-        return results
-        
+        return result

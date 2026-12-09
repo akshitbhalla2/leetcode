@@ -1,47 +1,23 @@
-# Last updated: 4/19/2026, 11:23:16 PM
+# Last updated: 12/6/2026, 4:18:48 AM
+import heapq
+
 class MedianFinder:
 
     def __init__(self):
-        self.numbers = []
-
-    def getIndex(self, target):
-
-        size = len(self.numbers)
-        left = 0
-        right = size - 1
-        
-        while left <= right:
-
-            mid = left + (right - left) // 2
-
-            if self.numbers[mid] == target:
-                return mid
-
-            if left == right:
-                if target > self.numbers[left]:
-                    return left + 1
-                else:
-                    return left
-            
-            if target > self.numbers[mid]:
-                left = mid + 1
-            else:
-                right = mid
-
-        return left
+        self.heap_left = []
+        self.heap_right = []
 
     def addNum(self, num: int) -> None:
-        index = self.getIndex(num)
-        self.numbers.insert(index, num)
-        # print("#", self.numbers)
+        heapq.heappush(self.heap_left, -num)
+        heapq.heappush(self.heap_right, -heapq.heappop(self.heap_left))
+
+        if len(self.heap_right) > len(self.heap_left):
+            heapq.heappush(self.heap_left, -heapq.heappop(self.heap_right))
 
     def findMedian(self) -> float:
-        size = len(self.numbers)
-        if size % 2 != 0:
-            return self.numbers[size//2]
-        else:
-            return (self.numbers[size//2] + self.numbers[size//2 - 1]) / 2
-        
+        if len(self.heap_left) > len(self.heap_right):
+            return -self.heap_left[0]
+        return (-self.heap_left[0] + self.heap_right[0]) / 2
 
 
 # Your MedianFinder object will be instantiated and called as such:
