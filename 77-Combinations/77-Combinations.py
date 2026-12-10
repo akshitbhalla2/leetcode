@@ -17,7 +17,7 @@ class Solution:
         dfs(1)
         return result
 
-        # # If duplicates need to be excluded
+        # # If duplicate combinations need to be excluded
         # nums.sort()
         # result = []
         # subset = []
