@@ -1,25 +1,25 @@
-# Last updated: 12/11/2026, 1:39:03 AM
+# Last updated: 12/11/2026, 1:56:22 AM
 class Solution:
     def countSubstrings(self, s: str) -> int:
 
-        count = 0
+        # count = 0
 
-        def expand(l, r):
-            c = 0
-            while (l >= 0) and (r < len(s)) and (s[l] == s[r]):
-                c += 1
-                l -= 1
-                r += 1
+        # def expand(l, r):
+        #     c = 0
+        #     while (l >= 0) and (r < len(s)) and (s[l] == s[r]):
+        #         c += 1
+        #         l -= 1
+        #         r += 1
 
-            return c
+        #     return c
 
-        for i in range(len(s)):
-            odd = expand(i, i)
-            even = expand(i, i + 1)
+        # for i in range(len(s)):
+        #     odd = expand(i, i)
+        #     even = expand(i, i + 1)
 
-            count += odd + even
+        #     count += odd + even
 
-        return count
+        # return count
 
 
         # # Manacher's Algorithm: O(n)
@@ -46,3 +46,16 @@ class Solution:
         #     count += (p[i] + 1) // 2
 
         # return count
+
+        # Dynamic Programming: O(n^2)
+        n = len(s)
+        dp = [[False] * n for _ in range(n)]
+        count = 0
+
+        for i in range(n-1, -1, -1):
+            for j in range(i, n):
+                if s[i] == s[j] and (j-i <= 2 or dp[i+1][j-1]):
+                    dp[i][j] = True
+                    count += 1
+
+        return count
