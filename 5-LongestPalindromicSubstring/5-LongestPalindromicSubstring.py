@@ -1,46 +1,48 @@
-# Last updated: 4/19/2026, 11:24:12 PM
+# Last updated: 12/11/2026, 1:30:07 AM
 class Solution:
     def longestPalindrome(self, s: str) -> str:
 
-        if not s:
-            return 0
+        result = ""
 
-        n = len(s)
-        dp = [[0 for _ in range(n)] for _ in range(n)]
-        pal = s[0]
-        pal_len = 1
+        def expand(l, r):
+            while (l >= 0) and (r < len(s)) and (s[l] == s[r]):
+                l -= 1
+                r += 1
 
-        for i in range(0, n):
-            dp[i][i] = 1
+            return s[l + 1: r]
 
-        for i in range(1, n):
-            if s[i-1] == s[i]:
-                dp[i-1][i] = 2
-                pal = s[i-1:i+1]
-                pal_len = 2
-            else:
-                dp[i-1][i] = 0
+        for i in range(len(s)):
+            odd = expand(i, i)
+            even = expand(i, i + 1)
 
-        for i in range(2, n):
-            for j in range(i, n):
-                
-                a = j - i
-                b = j
+            result = max(result, odd, even, key=len)
 
-                if s[a] != s[b]:
-                    dp[a][b] = 0
-                
-                else: 
-                    if dp[a+1][b-1] == 0:
-                        dp[a][b] = 0
-                    else:
-                        dp[a][b] = dp[a+1][b-1] + 2
-                    
-                        if dp[a][b] > pal_len: 
-                            pal = s[a:b+1]
-                            pal_len = dp[a][b] 
+        return result
 
-        return pal
 
-        
+        # # Manacher's Algorithm: O(n)
+
+        # t = "^#" + "#".join(s) + "#$"
+        # p = [0] * len(t)
+
+        # center = right = 0
+
+        # for i in range(1, len(t) - 1):
+        #     mirror = 2 * center - i
+
+        #     if i < right:
+        #         p[i] = min(right - i, p[mirror])
+
+        #     while t[i + p[i] + 1] == t[i - p[i] - 1]:
+        #         p[i] += 1
+
+        #     if i + p[i] > right:
+        #         center = i
+        #         right = i + p[i]
+
+        # max_len = max(p)
+        # center = p.index(max_len)
+
+        # start = (center - max_len) // 2
+        # return s[start:start + max_len]
 
