@@ -14,14 +14,14 @@ class Solution:
 
         result = []
 
-        def traverse(node):
+        def preorder(node):
             if not node:
                 return
 
             result.append(node.val)
-            traverse(node.left)
-            traverse(node.right)
+            preorder(node.left)
+            preorder(node.right)
 
-        traverse(root)
+        preorder(root)
 
         return result
