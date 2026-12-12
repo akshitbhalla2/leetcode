@@ -17,6 +17,7 @@ class Solution:
 
         # return sums
 
+        # Tabulation (bottom-up DP):
         dp = [0] * (n + 1)
         sub = 1
 
@@ -27,3 +28,13 @@ class Solution:
             dp[i] = dp[i - sub] + 1
 
         return dp
+
+        # Memoization alternative (top-down DP):
+        # memo = {0: 0}
+
+        # def dfs(num):
+        #     if num not in memo:
+        #         memo[num] = dfs(num >> 1) + (num & 1)
+        #     return memo[num]
+
+        # return [dfs(num) for num in range(n + 1)]

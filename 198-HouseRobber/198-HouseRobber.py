@@ -2,6 +2,7 @@
 class Solution:
     def rob(self, nums: list[int]) -> int:
 
+        # Space-optimized tabulation:
         if len(nums) == 1:
             return nums[0]
 
@@ -16,4 +17,15 @@ class Solution:
 
         return cur
 
+        # Memoization alternative (top-down DP):
+        # memo = {}
+
+        # def dfs(i):
+        #     if i >= len(nums):
+        #         return 0
+        #     if i not in memo:
+        #         memo[i] = max(nums[i] + dfs(i + 2), dfs(i + 1))
+        #     return memo[i]
+
+        # return dfs(0)
 

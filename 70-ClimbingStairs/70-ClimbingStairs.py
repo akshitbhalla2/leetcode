@@ -2,6 +2,7 @@
 class Solution:
     def climbStairs(self, n: int) -> int:
 
+        # Tabulation (bottom-up DP):
         if n == 1:
             return 1
 
@@ -15,3 +16,17 @@ class Solution:
             nums[i] = nums[i-1] + nums[i-2]
 
         return nums[-1]
+
+        # Memoization alternative (top-down DP):
+        # memo = {}
+
+        # def dfs(step):
+        #     if step == n:
+        #         return 1
+        #     if step > n:
+        #         return 0
+        #     if step not in memo:
+        #         memo[step] = dfs(step + 1) + dfs(step + 2)
+        #     return memo[step]
+
+        # return dfs(0)

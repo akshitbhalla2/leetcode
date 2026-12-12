@@ -46,7 +46,7 @@ class Solution:
         # start = (center - max_len) // 2
         # return s[start:start + max_len]
 
-        # Dynamic Programming: O(n^2)
+        # Tabulation (dynamic programming): O(n^2)
         n = len(s)
         dp = [[False] * n for _ in range(n)]
         start, max_len = 0, 1
@@ -60,4 +60,22 @@ class Solution:
                         start, max_len = i, j-i+1
 
         return s[start:start+max_len]
+
+        # Memoization alternative (top-down DP):
+        # memo = {}
+
+        # def is_palindrome(i, j):
+        #     if i >= j:
+        #         return True
+        #     if (i, j) not in memo:
+        #         memo[(i, j)] = s[i] == s[j] and is_palindrome(i + 1, j - 1)
+        #     return memo[(i, j)]
+
+        # n = len(s)
+        # start, max_len = 0, 0
+        # for i in range(n):
+        #     for j in range(i, n):
+        #         if j - i + 1 > max_len and is_palindrome(i, j):
+        #             start, max_len = i, j - i + 1
+        # return s[start:start + max_len]
 

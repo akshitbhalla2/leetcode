@@ -10,6 +10,7 @@ class Solution:
         # (including a negative number to an existing window will always bring down the current sum so a new window never starts there)
         # Therefore, dp[i] = max(nums[i], dp[i - 1] + nums[i]) with base case dp[0] = nums[0]
 
+        # Space-optimized tabulation (Kadane's algorithm):
         current = maximum = nums[0]
         for num in nums[1:]:
             current = max(num, current + num)
@@ -100,3 +101,17 @@ class Solution:
         # max_sum, start, end = dfs(0, len(nums) - 1)
 
         # return nums[start:end + 1]
+
+
+        # Memoization alternative (top-down DP):
+        # Educational only: recursion depth can exceed Python's limit for large inputs.
+        # memo = {}
+
+        # def dfs(i):
+        #     if i == 0:
+        #         return nums[0]
+        #     if i not in memo:
+        #         memo[i] = max(nums[i], nums[i] + dfs(i - 1))
+        #     return memo[i]
+
+        # return max(dfs(i) for i in range(len(nums)))

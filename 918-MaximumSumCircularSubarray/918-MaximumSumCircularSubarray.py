@@ -15,6 +15,7 @@ class Solution:
         # If it doesn't wrap then the max-subarray will be in the regular array.
         # If it wraps then the min-subarray will be in the regular array.
 
+        # Space-optimized tabulation (Kadane's algorithm for max and min subarrays):
         cur_max = maximum = nums[0]
         cur_min = minimum = nums[0]
         total = nums[0]
@@ -32,3 +33,24 @@ class Solution:
             return maximum
 
         return max(maximum, total - minimum)
+
+        # Memoization alternative (top-down DP):
+        # Educational only: recursion depth can exceed Python's limit for large inputs.
+        # max_memo = {0: nums[0]}
+        # min_memo = {0: nums[0]}
+
+        # def max_ending(i):
+        #     if i not in max_memo:
+        #         max_memo[i] = max(nums[i], nums[i] + max_ending(i - 1))
+        #     return max_memo[i]
+
+        # def min_ending(i):
+        #     if i not in min_memo:
+        #         min_memo[i] = min(nums[i], nums[i] + min_ending(i - 1))
+        #     return min_memo[i]
+
+        # maximum = max(max_ending(i) for i in range(len(nums)))
+        # if maximum < 0:
+        #     return maximum
+        # minimum = min(min_ending(i) for i in range(len(nums)))
+        # return max(maximum, sum(nums) - minimum)

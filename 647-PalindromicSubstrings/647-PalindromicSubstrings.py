@@ -47,7 +47,7 @@ class Solution:
 
         # return count
 
-        # Dynamic Programming: O(n^2)
+        # Tabulation (dynamic programming): O(n^2)
         n = len(s)
         dp = [[False] * n for _ in range(n)]
         count = 0
@@ -59,3 +59,20 @@ class Solution:
                     count += 1
 
         return count
+
+        # Memoization alternative (top-down DP):
+        # memo = {}
+
+        # def is_palindrome(i, j):
+        #     if i >= j:
+        #         return True
+        #     if (i, j) not in memo:
+        #         memo[(i, j)] = s[i] == s[j] and is_palindrome(i + 1, j - 1)
+        #     return memo[(i, j)]
+
+        # n = len(s)
+        # return sum(
+        #     is_palindrome(i, j)
+        #     for i in range(n)
+        #     for j in range(i, n)
+        # )
