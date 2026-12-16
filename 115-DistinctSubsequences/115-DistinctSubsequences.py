@@ -2,6 +2,7 @@
 class Solution:
     def numDistinct(self, s: str, t: str) -> int:
 
+        # Memoization
         # memo = {}
 
         # def dfs(i, j):
@@ -24,6 +25,7 @@ class Solution:
 
         # return dfs(0, 0)
 
+        # Tabulation
         m, n = len(s), len(t)
         dp = [[0] * (n + 1) for _ in range(m + 1)]
 

@@ -2,6 +2,7 @@
 class Solution:
     def longestPalindromeSubseq(self, s: str) -> int:
 
+        # Memoization
         # memo = {}
 
         # def dfs(i, j):
@@ -23,6 +24,7 @@ class Solution:
 
         # return dfs(0, len(s) - 1)
 
+        # Tabulation
         n = len(s)
         dp = [[0] * n for _ in range(n)]
 

@@ -1,3 +1,4 @@
+# Last updated: 12/12/2026, 12:15:35 AM
 class Solution:
     def minDistance(self, word1: str, word2: str) -> int:
 
@@ -5,6 +6,7 @@ class Solution:
         delete_cost = 1
         replace_cost = 1
 
+        # Memoization
         # memo = {}
 
         # def dfs(i, j):
@@ -31,6 +33,7 @@ class Solution:
 
         # return dfs(0, 0)
 
+        # Tabulation
         m, n = len(word1), len(word2)
         dp = [[0] * (n + 1) for _ in range(m + 1)]
 

@@ -1,3 +1,4 @@
+# Last updated: 12/9/2026, 11:16:02 PM
 class Solution:
     def combine(self, n: int, k: int) -> list[list[int]]:
 

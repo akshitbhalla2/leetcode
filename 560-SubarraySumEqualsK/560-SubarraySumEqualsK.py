@@ -1,3 +1,4 @@
+# Last updated: 12/5/2026, 3:53:47 PM
 class Solution:
     def subarraySum(self, nums: List[int], k: int) -> int:
 

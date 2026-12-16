@@ -2,6 +2,7 @@
 class Solution:
     def longestCommonSubsequence(self, text1: str, text2: str) -> int:
 
+        # Memoization
         # memo = {}
 
         # def dfs(i, j):
@@ -37,6 +38,7 @@ class Solution:
 
         # return length
 
+        # Tabulation
         # Observations:
         # If characters match, they contribute 1 unit to the LCS length.
         # If characters don't match, we can either skip the character from text1 or text2 and take the maximum LCS length from those two options.
