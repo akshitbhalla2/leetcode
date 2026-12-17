@@ -1,4 +1,4 @@
-# Last updated: 12/16/2026, 1:53:06 AM
+# Last updated: 12/16/2026, 9:57:35 PM
 class Solution:
     def canPartition(self, nums: list[int]) -> bool:
 
@@ -9,14 +9,13 @@ class Solution:
         #     return False
 
         # target = total // 2
+
         # memo = {}
 
         # def dfs(i, remaining):
-        #     if remaining == 0:
-        #         return True
 
-        #     if (i == len(nums)) or (remaining < 0):
-        #         return False
+        #     if i == len(nums):
+        #         return remaining == 0
 
         #     if (i, remaining) in memo:
         #         return memo[(i, remaining)]
