@@ -36,11 +36,10 @@ numArray.sumRange(0, 5); // return (-2) + 0 + 3 + (-5) + 2 + (-1) = -3
 
 
  
-Constraints:
+**Constraints:**
 
-
-	1 <= nums.length <= 104
-	-105 <= nums[i] <= 105
-	0 <= left <= right < nums.length
-	At most 104 calls will be made to sumRange.
+- `1 <= nums.length <= 10^4`
+- `-10^5 <= nums[i] <= 10^5`
+- `0 <= left <= right < nums.length`
+- At most `10^4` calls will be made to `sumRange`.
 

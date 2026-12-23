@@ -11,15 +11,10 @@ You are keeping the scores for a baseball game with strange rules. At the beginn
 
 You are given a list of strings `operations`, where `operations[i]` is the `i^th` operation you must apply to the record and is one of the following:
 
-- An integer `x`.
-
-- Record a new score of `x`.
-
-- `'+'`. - Record a new score that is the sum of the previous two scores.
-
-- `'D'`. - Record a new score that is the double of the previous score.
-
-- `'C'`. - Invalidate the previous score, removing it from the record.
+- An integer `x`: Record a new score of `x`.
+- `'+'`: Record a new score that is the sum of the previous two scores.
+- `'D'`: Record a new score that is the double of the previous score.
+- `'C'`: Invalidate the previous score, removing it from the record.
 
 Return *the sum of all the scores on the record after applying all the operations*.
 
