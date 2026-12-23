@@ -1,4 +1,4 @@
--- Last updated: 11/15/2026, 5:21:19 PM
+-- Last updated: 4/19/2026, 11:22:17 PM
 # Write your MySQL query statement below
 
 SELECT A.customer_id, COUNT(A.customer_id) AS count_no_trans 

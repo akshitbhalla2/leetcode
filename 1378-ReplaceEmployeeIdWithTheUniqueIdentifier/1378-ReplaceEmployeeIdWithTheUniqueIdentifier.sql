@@ -1,4 +1,4 @@
--- Last updated: 11/15/2026, 5:21:31 PM
+-- Last updated: 4/19/2026, 11:22:23 PM
 # Write your MySQL query statement below
 
 SELECT B.unique_id, A.name
