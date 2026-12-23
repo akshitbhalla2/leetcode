@@ -64,7 +64,7 @@ class Solution:
 
         return "".join(result)
 
-        # # Approach 3: Hirschberg's algorithm for SCS reconstruction (not implemented)
+        # # Approach 3: Hirschberg's algorithm for SCS reconstruction
         # # Time: O(m * n)
         # # Space: O(min(m, n)) DP workspace, O(log(max(m, n) + 1)) recursion stack,
         # # and O(m + n) for the LCS and SCS output

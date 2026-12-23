@@ -25,7 +25,7 @@ class LRUCache:
             self.cache.popitem(last=False)
 
 
-# Approach 2 (not implemented): Hash map + doubly linked list
+# Approach 2: Hash map + doubly linked list
 # Time: O(1) average per get/put
 # Space: O(capacity)
 

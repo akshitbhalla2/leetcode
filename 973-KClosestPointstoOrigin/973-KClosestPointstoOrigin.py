@@ -24,4 +24,4 @@ class Solution:
 
         return [point for _, point in heap]
 
-        # Approach 3 (not implemented): Quickselect averages O(n) time, O(n^2) worst case, O(1) auxiliary space.
+        # Approach 3: Quickselect averages O(n) time, O(n^2) worst case, O(1) auxiliary space.
