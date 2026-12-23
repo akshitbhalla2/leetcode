@@ -5,7 +5,7 @@ class Solution:
         # # Approach 1: List concatenation
         # # Time: O(n)
         # # Space: O(n)
-        # # return nums + nums
+        # return nums + nums
 
         # # Approach 2: Preallocate and fill
         # # Time: O(n)

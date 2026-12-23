@@ -2,11 +2,7 @@
 from collections import OrderedDict  # get/set: O(1), move_to_end: O(1), popitem: O(1), space: O(n)
 
 # Approach 1: OrderedDict
-# Time: O(1) per get/put
-# Space: O(capacity)
-#
-# Approach 2: Hash map + doubly linked list
-# Time: O(1) per get/put
+# Time: O(1) average per get/put
 # Space: O(capacity)
 
 class LRUCache:
@@ -28,6 +24,10 @@ class LRUCache:
         if len(self.cache) > self.capacity:
             self.cache.popitem(last=False)
 
+
+# Approach 2 (not implemented): Hash map + doubly linked list
+# Time: O(1) average per get/put
+# Space: O(capacity)
 
 # Your LRUCache object will be instantiated and called as such:
 # obj = LRUCache(capacity)

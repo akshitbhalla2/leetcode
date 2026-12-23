@@ -3,9 +3,9 @@ class Solution:
     def maxTurbulenceSize(self, arr: list[int]) -> int:
 
         # # Approach 1: Memoization
-        # Time: O(n)
-        # Space: O(n) for the memo and recursion stack
-        # Note: recursion depth can reach n and exceed Python's recursion limit.
+        # # Time: O(n)
+        # # Space: O(n) for the memo and recursion stack
+        # # Note: recursion depth can reach n and exceed Python's recursion limit.
         # memo = {}
         #
         # def dfs(i, direction):

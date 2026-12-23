@@ -36,15 +36,15 @@ class Solution:
         # # Space: O(n)
         # # For a circular array:
         # n = len(nums)
+        # first_seen = {}
         # last_seen = {}
 
         # for i, num in enumerate(nums):
         #     if num in last_seen:
-        #         j = last_seen[num]
-
-        #         if min(i - j, n - (i - j)) <= k:
+        #         if i - last_seen[num] <= k or n - (i - first_seen[num]) <= k:
         #             return True
-
+        #     else:
+        #         first_seen[num] = i
         #     last_seen[num] = i
 
         # return False

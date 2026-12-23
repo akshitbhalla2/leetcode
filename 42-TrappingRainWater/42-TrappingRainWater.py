@@ -5,8 +5,8 @@ class Solution:
         # # Approach 1: Prefix and suffix maxima
         # # Time: O(n)
         # # Space: O(n)
-        # observation:
-        # water[i] = max(min(lmax[i], rmax[i]) - height[i], 0)
+        # # Observation:
+        # # water[i] = max(min(lmax[i], rmax[i]) - height[i], 0)
 
         # n = len(height)
 

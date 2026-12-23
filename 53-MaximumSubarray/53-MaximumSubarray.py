@@ -7,7 +7,7 @@ class Solution:
         # 1) Either include that number in the previous window
         # 2) Or start a new window at that number
         # We want whatever gives us maximum sum.
-        # (including a negative number to an existing window will always bring down the current sum so a new window never starts there)
+        # Starting fresh is better when the previous window's sum is negative.
         # Therefore, dp[i] = max(nums[i], dp[i - 1] + nums[i]) with base case dp[0] = nums[0]
 
         # Approach 1: Tabulation (space optimized)
