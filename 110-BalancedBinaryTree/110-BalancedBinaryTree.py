@@ -8,6 +8,10 @@
 class Solution:
     def isBalanced(self, root: TreeNode | None) -> bool:
 
+        # Approach 1: Bottom-up height check
+        # Time: O(n)
+        # Space: O(h) recursion stack; O(n) worst case
+        # A skewed tree can make recursion depth O(n) and exceed Python's recursion limit.
         def height(node):
 
             if not node:

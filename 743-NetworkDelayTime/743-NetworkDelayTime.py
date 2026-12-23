@@ -5,6 +5,9 @@ import heapq
 class Solution:
     def networkDelayTime(self, times: list[list[int]], n: int, k: int) -> int:
 
+        # Approach 1: Dijkstra's algorithm with a min-heap
+        # Time: O((V + E) log V)
+        # Space: O(V + E)
         # graph construction
         graph = {i: [] for i in range(1, n + 1)}
 

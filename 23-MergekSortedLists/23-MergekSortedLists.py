@@ -9,6 +9,9 @@ import heapq
 class Solution:
     def mergeKLists(self, lists: list[ListNode | None]) -> ListNode | None:
 
+        # # Approach 1: Pairwise merge
+        # # Time: O(k + N * log(k + 1)), where N is the total number of nodes
+        # # Space: O(N + k) for recursive merge calls and temporary lists
         # if not lists:
         #     return None
 
@@ -34,6 +37,9 @@ class Solution:
 
         # return lists[0]
 
+        # Approach 2: Min-heap
+        # Time: O(k + N * log(k + 1))
+        # Space: O(k)
         heap = []
         for i, node in enumerate(lists):
             if node:

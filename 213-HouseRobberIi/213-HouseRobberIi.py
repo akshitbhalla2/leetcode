@@ -1,4 +1,4 @@
-# Last updated: 4/19/2026, 11:23:23 PM
+# Last updated: 12/23/2026, 12:43:18 AM
 class Solution:
     def rob(self, nums: List[int]) -> int:
 
@@ -7,7 +7,9 @@ class Solution:
         if size == 1:
             return nums[0]
 
-        # # Memoization: O(n) time and space
+        # # Approach 1: Memoization
+        # # Time: O(n)
+        # # Space: O(n) for the memo and recursion stack
         # def rob_linear(start, end):
         #     memo = {}
         #
@@ -22,7 +24,9 @@ class Solution:
         #
         # return max(rob_linear(0, size - 1), rob_linear(1, size))
 
-        # Tabulation (space optimized): O(n) time, O(1) space
+        # Approach 2: Tabulation (space optimized)
+        # Time: O(n)
+        # Space: O(1)
         def rob_linear(start, end):
             two_back = one_back = 0
 

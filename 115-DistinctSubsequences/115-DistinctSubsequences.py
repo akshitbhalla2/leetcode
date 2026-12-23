@@ -2,7 +2,10 @@
 class Solution:
     def numDistinct(self, s: str, t: str) -> int:
 
-        # # Memoization
+        # # Approach 1: Memoization
+        # # Time: O(m * n)
+        # # Space: O(m * n) for the memo, plus O(m) recursion stack
+        # # Note: recursion depth can reach O(len(s)) and exceed Python's recursion limit.
         # memo = {}
 
         # def dfs(i, j):
@@ -25,8 +28,10 @@ class Solution:
 
         # return dfs(0, 0)
 
-        # Tabulation
+        # Approach 2: Tabulation
         m, n = len(s), len(t)
+        # Time: O(m * n)
+        # Space: O(m * n)
         dp = [[0] * (n + 1) for _ in range(m + 1)]
 
         for i in range(m + 1):
@@ -40,3 +45,20 @@ class Solution:
                     dp[i][j] = dp[i + 1][j]
 
         return dp[0][0]
+
+        # # Approach 3: Tabulation (space optimized)
+        # # Time: O((m + 1) * (n + 1))
+        # # Space: O(min(m, n) + 1)
+        # m, n = len(s), len(t)
+        # if n > m:
+        #     return 0
+        #
+        # dp = [0] * (n + 1)
+        # dp[0] = 1
+        #
+        # for char in s:
+        #     for j in range(n - 1, -1, -1):
+        #         if char == t[j]:
+        #             dp[j + 1] += dp[j]
+        #
+        # return dp[n]

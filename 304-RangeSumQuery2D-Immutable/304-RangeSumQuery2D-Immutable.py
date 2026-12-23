@@ -1,6 +1,9 @@
 # Last updated: 12/5/2026, 1:34:20 AM
 class NumMatrix:
 
+    # Approach 1: 2D prefix sums
+    # Time: __init__ O(rows * cols); sumRegion O(1)
+    # Space: O(rows * cols)
     def __init__(self, matrix: list[list[int]]):
 
         rows, cols = len(matrix), len(matrix[0])

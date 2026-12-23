@@ -2,9 +2,11 @@
 class Solution:
     def isPalindrome(self, s: str) -> bool:
 
+        # Approach 1: Two pointers, skipping non-alphanumeric characters
+        # Time: O(n)
+        # Space: O(1)
         left, right = 0, len(s) - 1
 
-        # Two pointers: O(n) time, O(1) space
         while left < right:
             while left < right and not s[left].isalnum():
                 left += 1

@@ -5,6 +5,9 @@ import heapq
 class Solution:
     def maxProbability(self, n: int, edges: list[list[int]], succProb: list[float], start_node: int, end_node: int) -> float:
 
+        # Approach 1: Dijkstra's algorithm with a max-heap
+        # Time: O((V + E) log V)
+        # Space: O(V + E)
         graph = {i: [] for i in range(n)}
 
         for (u, v), p in zip(edges, succProb):

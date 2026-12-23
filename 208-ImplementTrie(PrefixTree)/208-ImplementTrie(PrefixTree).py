@@ -6,6 +6,9 @@ class TrieNode:
 
 class Trie:
 
+    # Approach 1: Trie
+    # Time: O(L) per insert/search/startsWith, where L is the word or prefix length
+    # Space: O(T), where T is the total number of characters stored
     def __init__(self):
         self.root = TrieNode()
 

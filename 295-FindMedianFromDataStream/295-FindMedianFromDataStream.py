@@ -3,6 +3,9 @@ import heapq
 
 class MedianFinder:
 
+    # Approach 1: Two heaps
+    # Time: addNum O(log n); findMedian O(1)
+    # Space: O(n)
     def __init__(self):
         self.heap_left = []
         self.heap_right = []

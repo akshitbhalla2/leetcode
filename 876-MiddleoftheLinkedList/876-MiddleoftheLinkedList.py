@@ -7,6 +7,9 @@
 class Solution:
     def middleNode(self, head: ListNode | None) -> ListNode | None:
 
+        # Approach 1: Slow and fast pointers
+        # Time: O(n)
+        # Space: O(1)
         fast, slow = head, head
 
         while fast and fast.next:

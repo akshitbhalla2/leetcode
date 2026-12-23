@@ -9,6 +9,9 @@
 class Solution:
     def detectCycle(self, head: Optional[ListNode]) -> Optional[ListNode]:
 
+        # Approach 1: Floyd's cycle detection
+        # Time: O(n)
+        # Space: O(1)
         slow = fast = head
 
         while fast and fast.next:

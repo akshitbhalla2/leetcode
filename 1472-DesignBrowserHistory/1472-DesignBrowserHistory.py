@@ -8,10 +8,9 @@ class ListNode:
 
 class BrowserHistory:
 
-    # Doubly Linked List
-    # visit O(1)
-    # back O(n)
-    # forward O(n)
+    # Approach 1: Doubly linked list
+    # Time: visit O(1); back/forward O(steps)
+    # Space: O(v) for visited pages
 
     def __init__(self, homepage: str):
         self.cur = ListNode(val=homepage, prv=None, nxt=None)
@@ -33,28 +32,27 @@ class BrowserHistory:
                 self.cur = self.cur.nxt
         return self.cur.val
 
-    # # Dynamic Array
-    # # visit O(1)
-    # # back O(1)
-    # # forward O(1)
-
+    # # Approach 2: Dynamic array with a current index
+    # # Time: visit O(1) amortized; back/forward O(1)
+    # # Space: O(v) for stored history entries, where v is the number of visits
+    #
     # def __init__(self, homepage: str):
     #     self.history = [homepage]
     #     self.cur = 0
-    #     self.end = 0  # last valid index
-
+    #     self.end = 0
+    #
     # def visit(self, url: str) -> None:
     #     self.cur += 1
     #     if self.cur < len(self.history):
-    #         self.history[self.cur] = url  # overwrite stale entry
+    #         self.history[self.cur] = url
     #     else:
     #         self.history.append(url)
-    #     self.end = self.cur  # discards forward history
-
+    #     self.end = self.cur
+    #
     # def back(self, steps: int) -> str:
     #     self.cur = max(0, self.cur - steps)
     #     return self.history[self.cur]
-
+    #
     # def forward(self, steps: int) -> str:
     #     self.cur = min(self.end, self.cur + steps)
     #     return self.history[self.cur]

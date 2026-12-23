@@ -6,8 +6,12 @@ class ListNode:
 
 class MyLinkedList:
 
+    # Approach 1: Singly linked list with head, tail, and tracked size
+    # Time: get/addAtIndex/deleteAtIndex O(n); addAtHead/addAtTail O(1)
+    # Space: O(n)
     def __init__(self):
         self.head = None
+        self.tail = None
         self.size = 0
 
 
@@ -39,12 +43,15 @@ class MyLinkedList:
         if index == 0:
             node.next = self.head
             self.head = node
+            if self.tail is None:
+                self.tail = node
 
         elif index == self.size:
-            cur = self.head
-            for _ in range(index-1):
-                cur = cur.next
-            cur.next = node
+            if self.tail is None:
+                self.head = node
+            else:
+                self.tail.next = node
+            self.tail = node
 
         else:
             cur = self.head
@@ -63,12 +70,15 @@ class MyLinkedList:
 
         if index == 0:
             self.head = self.head.next
+            if self.head is None:
+                self.tail = None
 
         elif index == self.size - 1:
             cur = self.head
             for _ in range(index - 1):
                 cur = cur.next
             cur.next = None
+            self.tail = cur
 
         else:
             cur = self.head

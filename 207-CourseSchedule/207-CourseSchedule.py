@@ -5,6 +5,9 @@ from collections import defaultdict, deque
 class Solution:
     def canFinish(self, numCourses: int, prerequisites: list[list[int]]) -> bool:
 
+        # Approach 1: Kahn's topological sort
+        # Time: O(V + E)
+        # Space: O(V + E)
         def topologicalSort(n, edges):
             # BFS - Kahn's Algorithm
 

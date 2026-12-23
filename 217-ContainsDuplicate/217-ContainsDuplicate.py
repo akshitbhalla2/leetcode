@@ -2,6 +2,9 @@
 class Solution:
     def containsDuplicate(self, nums: list[int]) -> bool:
 
+        # Approach 1: Hash set
+        # Time: O(n) average
+        # Space: O(n)
         seen = set()
         for num in nums:
             if num in seen:

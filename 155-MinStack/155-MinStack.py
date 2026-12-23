@@ -1,6 +1,9 @@
 # Last updated: 11/15/2026, 7:55:03 PM
 class MinStack:
 
+    # Approach 1: Store the current minimum with every value
+    # Time: O(1) per operation
+    # Space: O(n)
     def __init__(self):
         self.stack = []
         self.min_ = float("inf")

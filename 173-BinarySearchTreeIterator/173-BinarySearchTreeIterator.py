@@ -7,6 +7,9 @@
 #         self.right = right
 class BSTIterator:
 
+    # Approach 1: Lazy inorder traversal with an explicit stack
+    # __init__: O(1) time; next: O(h) worst case and O(1) amortized; hasNext: O(1)
+    # Space: O(h)
     def __init__(self, root: TreeNode | None):
         self.stack = [(root, False)] if root else []
 

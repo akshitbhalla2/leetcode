@@ -1,7 +1,13 @@
 # Last updated: 12/22/2026, 8:01:30 PM
 from collections import OrderedDict  # get/set: O(1), move_to_end: O(1), popitem: O(1), space: O(n)
 
-# Alternatively, a hash map + doubly linked list avoids importing OrderedDict.
+# Approach 1: OrderedDict
+# Time: O(1) per get/put
+# Space: O(capacity)
+#
+# Approach 2: Hash map + doubly linked list
+# Time: O(1) per get/put
+# Space: O(capacity)
 
 class LRUCache:
 

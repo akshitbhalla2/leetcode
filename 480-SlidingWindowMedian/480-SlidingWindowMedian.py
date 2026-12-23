@@ -1,9 +1,12 @@
 # Last updated: 12/21/2026, 7:44:23 PM
-from sortedcontainers import SortedList  # add/remove: O(log k), indexing: O(1)
+from sortedcontainers import SortedList  # add/remove/index: O(log k) approximately
 
 
 class Solution:
     def medianSlidingWindow(self, nums: list[int], k: int) -> list[float]:
+        # Approach 1: Sorted multiset
+        # Time: O(n * log(k + 1)) approximately
+        # Space: O(k) auxiliary, plus O(n - k + 1) for the output
         window = SortedList(nums[:k])  # Initialize sorted window
         result = []
 

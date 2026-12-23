@@ -2,7 +2,9 @@
 class Solution:
     def findMaxForm(self, strs: list[str], m: int, n: int) -> int:
 
-        # # Memoization
+        # # Approach 1: Memoization
+        # # Time: O(S * (m + 1) * (n + 1) * L), where S is len(strs) and L is the max string length
+        # # Space: O(S * (m + 1) * (n + 1)) for the memo, plus O(S) recursion stack
         # memo = {}
 
         # def dfs(i, zeros, ones):
@@ -27,7 +29,9 @@ class Solution:
 
         # return dfs(0, m, n)
 
-        # Tabulation (space optimized)
+        # Approach 2: Tabulation (space optimized)
+        # Time: O(T + S * (m + 1) * (n + 1)), where T is the total input string length
+        # Space: O((m + 1) * (n + 1))
         dp = [[0] * (n + 1) for _ in range(m + 1)]
 
         for s in strs:

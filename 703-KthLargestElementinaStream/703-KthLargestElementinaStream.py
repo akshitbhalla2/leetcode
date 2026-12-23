@@ -3,6 +3,9 @@ import heapq
 
 class KthLargest:
 
+    # Approach 1: Min-heap containing the largest k values
+    # Time: __init__ O(n log k); add O(log k)
+    # Space: O(k)
     def __init__(self, k: int, nums: list[int]):
         self.k = k
         self.heap = []

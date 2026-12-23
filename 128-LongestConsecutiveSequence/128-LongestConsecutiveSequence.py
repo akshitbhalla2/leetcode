@@ -4,6 +4,7 @@ class UnionFind:
         self.parent = list(range(n))
         self.size = [1] * n
 
+    # A deep parent chain can make recursion depth O(n) before path compression.
     def find(self, x):
         if self.parent[x] != x:
             self.parent[x] = self.find(self.parent[x])
@@ -25,6 +26,9 @@ class UnionFind:
 class Solution:
     def longestConsecutive(self, nums: list[int]) -> int:
 
+        # # Approach 1: Hash set, starting only at sequence beginnings
+        # # Time: O(n) average
+        # # Space: O(n)
         # numSet = set(nums)
         # longest = 0
 
@@ -39,6 +43,9 @@ class Solution:
 
         # return longest
 
+        # Approach 2: Union-Find with path compression
+        # Time: O(n log n) amortized with path compression only
+        # Space: O(n)
         if not nums:
             return 0
 

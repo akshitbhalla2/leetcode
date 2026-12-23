@@ -3,6 +3,9 @@
 class Solution:
     def containsNearbyDuplicate(self, nums: list[int], k: int) -> bool:
 
+        # # Approach 1: Last-seen index map
+        # # Time: O(n) average
+        # # Space: O(n)
         # seen = {}
 
         # for i, num in enumerate(nums):
@@ -13,6 +16,9 @@ class Solution:
 
         # return False
 
+        # Approach 2: Sliding window set
+        # Time: O(n) average
+        # Space: O(min(n, k + 1))
         window = set()
         for i, num in enumerate(nums):
             if num in window:
@@ -25,6 +31,9 @@ class Solution:
 
         return False
 
+        # # Approach 3: Last-seen index map for circular distance
+        # # Time: O(n) average
+        # # Space: O(n)
         # # For a circular array:
         # n = len(nums)
         # last_seen = {}

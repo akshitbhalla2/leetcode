@@ -1,6 +1,9 @@
 # Last updated: 11/26/2026, 5:53:58 PM
 class Solution:
     def merge(self, nums1: list[int], m: int, nums2: list[int], n: int) -> None:
+        # Approach 1: Merge from the end
+        # Time: O(m + n)
+        # Space: O(1)
         """
         Do not return anything, modify nums1 in-place instead.
         """

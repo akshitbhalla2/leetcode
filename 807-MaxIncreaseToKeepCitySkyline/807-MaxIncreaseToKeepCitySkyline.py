@@ -1,7 +1,10 @@
-# Last updated: 11/15/2026, 5:22:00 PM
+# Last updated: 4/20/2026, 1:17:49 AM
 class Solution:
     def maxIncreaseKeepingSkyline(self, grid: List[List[int]]) -> int:
 
+        # Approach 1: Compute row and column maxima
+        # Time: O(rows * cols)
+        # Space: O(rows * cols)
         import numpy as np
 
         t = np.array(grid)

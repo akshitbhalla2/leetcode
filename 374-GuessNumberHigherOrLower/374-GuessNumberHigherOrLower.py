@@ -8,6 +8,9 @@
 
 class Solution:
     def guessNumber(self, n: int) -> int:
+        # Approach 1: Binary search
+        # Time: O(log n)
+        # Space: O(1)
         lt = 1
         rt = n
 

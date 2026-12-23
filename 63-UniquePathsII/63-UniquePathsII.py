@@ -3,7 +3,9 @@
 class Solution:
     def uniquePathsWithObstacles(self, obstacleGrid: list[list[int]]) -> int:
 
-        # Tabulation (space optimized): O(rows * cols) time, O(min(rows, cols)) space
+        # Approach 1: Tabulation (space optimized)
+        # Time: O(rows * cols)
+        # Space: O(min(rows, cols))
         rows, cols = len(obstacleGrid), len(obstacleGrid[0])
 
         lines = obstacleGrid if cols <= rows else zip(*obstacleGrid)
@@ -20,7 +22,9 @@ class Solution:
 
         return dp[-1]
 
-        # Memoization:
+        # # Approach 2: Memoization
+        # # Time: O(rows * cols)
+        # # Space: O(rows * cols) for the memo, plus O(rows + cols) recursion stack
         # rows, cols = len(obstacleGrid), len(obstacleGrid[0])
         # memo = {}
 

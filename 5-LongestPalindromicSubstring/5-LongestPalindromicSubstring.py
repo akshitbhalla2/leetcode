@@ -2,25 +2,30 @@
 class Solution:
     def longestPalindrome(self, s: str) -> str:
 
-        # result = ""
+        # Approach 1: Expand around each possible center
+        # Time: O(n^2)
+        # Space: O(n) for temporary substrings; O(n) for the returned substring
+        result = ""
 
-        # def expand(l, r):
-        #     while (l >= 0) and (r < len(s)) and (s[l] == s[r]):
-        #         l -= 1
-        #         r += 1
+        def expand(l, r):
+            while (l >= 0) and (r < len(s)) and (s[l] == s[r]):
+                l -= 1
+                r += 1
 
-        #     return s[l + 1: r]
+            return s[l + 1: r]
 
-        # for i in range(len(s)):
-        #     odd = expand(i, i)
-        #     even = expand(i, i + 1)
+        for i in range(len(s)):
+            odd = expand(i, i)
+            even = expand(i, i + 1)
 
-        #     result = max(result, odd, even, key=len)
+            result = max(result, odd, even, key=len)
 
-        # return result
+        return result
 
 
-        # # Manacher's Algorithm: O(n)
+        # # Approach 2: Manacher's algorithm
+        # # Time: O(n)
+        # # Space: O(n)
 
         # t = "^#" + "#".join(s) + "#$"
         # p = [0] * len(t)
@@ -46,22 +51,26 @@ class Solution:
         # start = (center - max_len) // 2
         # return s[start:start + max_len]
 
-        # Tabulation (dynamic programming): O(n^2)
-        n = len(s)
-        dp = [[False] * n for _ in range(n)]
-        start, max_len = 0, 1
+        # # Approach 3: Tabulation
+        # # Time: O(n^2)
+        # # Space: O(n^2)
+        # n = len(s)
+        # dp = [[False] * n for _ in range(n)]
+        # start, max_len = 0, 1
+        #
+        # for i in range(n-1, -1, -1):
+        #     for j in range(i, n):
+        #         if s[i] == s[j] and (j-i <= 2 or dp[i+1][j-1]):
+        #             dp[i][j] = True
+        #
+        #             if j-i+1 > max_len:
+        #                 start, max_len = i, j-i+1
+        #
+        # return s[start:start+max_len]
 
-        for i in range(n-1, -1, -1):
-            for j in range(i, n):
-                if s[i] == s[j] and (j-i <= 2 or dp[i+1][j-1]):
-                    dp[i][j] = True
-
-                    if j-i+1 > max_len:
-                        start, max_len = i, j-i+1
-
-        return s[start:start+max_len]
-
-        # Memoization alternative (top-down DP):
+        # # Approach 4: Memoization
+        # # Time: O(n^2)
+        # # Space: O(n^2) for the memo, plus O(n) recursion stack
         # memo = {}
 
         # def is_palindrome(i, j):

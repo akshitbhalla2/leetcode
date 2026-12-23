@@ -8,6 +8,9 @@
 class Solution:
     def hasCycle(self, head: Optional[ListNode]) -> bool:
 
+        # Approach 1: Floyd's cycle detection
+        # Time: O(n)
+        # Space: O(1)
         slow, fast = head, head
 
         while fast and fast.next:

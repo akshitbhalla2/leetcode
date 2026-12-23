@@ -2,7 +2,9 @@
 class Solution:
     def rob(self, nums: list[int]) -> int:
 
-        # Space-optimized tabulation:
+        # Approach 1: Tabulation (space optimized)
+        # Time: O(n)
+        # Space: O(1)
         if len(nums) == 1:
             return nums[0]
 
@@ -17,7 +19,9 @@ class Solution:
 
         return cur
 
-        # Memoization alternative (top-down DP):
+        # # Approach 2: Memoization
+        # # Time: O(n)
+        # # Space: O(n) for the memo and recursion stack
         # memo = {}
 
         # def dfs(i):

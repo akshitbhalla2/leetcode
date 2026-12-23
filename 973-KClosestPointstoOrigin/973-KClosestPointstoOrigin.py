@@ -4,10 +4,13 @@ import heapq
 class Solution:
     def kClosest(self, points: list[list[int]], k: int) -> list[list[int]]:
         
+        # # Approach 1: Sort by distance
+        # # Time: O(n log n)
+        # # Space: O(n) for the sorted result
         # points = sorted(points, key=lambda p: (p[0]**2 + p[1]**2)**0.5)
         # return points[:k]
 
-        # Max heap
+        # Approach 2: Max-heap of the k closest points
         # Time: O(n log k)
         # Space: O(k)
         heap = []
@@ -21,4 +24,4 @@ class Solution:
 
         return [point for _, point in heap]
 
-        # Quickselect partition algorithm can achieve average O(n) time, with O(n^2) worst case.
+        # Approach 3 (not implemented): Quickselect averages O(n) time, O(n^2) worst case, O(1) auxiliary space.

@@ -2,6 +2,9 @@
 class Solution:
     def pivotIndex(self, nums: list[int]) -> int:
 
+        # Approach 1: Running left and right sums
+        # Time: O(n)
+        # Space: O(1)
         total = sum(nums)
         ltotal, rtotal = 0, total
 

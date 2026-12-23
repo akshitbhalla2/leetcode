@@ -8,6 +8,9 @@
 class Solution:
     def postorderTraversal(self, root: TreeNode | None) -> list[int]:
 
+        # Approach 1: Recursive postorder traversal
+        # Time: O(n)
+        # Space: O(n), including the result; recursion stack is O(h)
         # inorder    : left, root, right
         # pre-order  : root, left, right
         # post-order : left, right, root

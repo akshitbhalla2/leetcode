@@ -1,6 +1,9 @@
 # Last updated: 11/26/2026, 11:39:50 PM
 class Solution:
     def sortColors(self, nums: list[int]) -> None:
+        # Approach 1: Dutch national flag algorithm
+        # Time: O(n)
+        # Space: O(1)
         """
         Do not return anything, modify nums in-place instead.
         """

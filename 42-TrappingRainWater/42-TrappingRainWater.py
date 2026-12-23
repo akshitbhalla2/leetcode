@@ -2,6 +2,9 @@
 class Solution:
     def trap(self, height: list[int]) -> int:
 
+        # # Approach 1: Prefix and suffix maxima
+        # # Time: O(n)
+        # # Space: O(n)
         # observation:
         # water[i] = max(min(lmax[i], rmax[i]) - height[i], 0)
 
@@ -27,6 +30,9 @@ class Solution:
 
         # return water
 
+        # Approach 2: Two pointers
+        # Time: O(n)
+        # Space: O(1)
         left, right = 0, len(height) - 1
         lmax = rmax = 0
         water = 0

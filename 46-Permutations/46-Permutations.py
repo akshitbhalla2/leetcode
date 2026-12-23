@@ -2,6 +2,9 @@
 class Solution:
     def permute(self, nums: list[int]) -> list[list[int]]:
 
+        # Approach 1: Backtracking
+        # Time: O(n * n!), including copying each permutation
+        # Space: O(n * n!) for the output; O(n) auxiliary recursion/path space
         result = []
         subset = []
         used = [False] * len(nums)

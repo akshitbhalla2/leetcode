@@ -1,22 +1,18 @@
-# Last updated: 4/19/2026, 11:23:17 PM
+# Last updated: 12/22/2026, 7:52:31 PM
 # The isBadVersion API is already defined for you.
 # def isBadVersion(version: int) -> bool:
 
 class Solution:
     def firstBadVersion(self, n: int) -> int:
-        
-        left, right = 0, n-1
+        lo, hi = 1, n
 
-        while left < right:
-
-            mid = (left + right) // 2
-
-            if isBadVersion(mid + 1):
-                right = mid
-
+        while lo < hi:
+            mid = (lo + hi) // 2
+            if isBadVersion(mid):
+                hi = mid
             else:
-                left = mid + 1
+                lo = mid + 1
 
-        return left + 1
-
-        
+        # Time: O(log n)
+        # Space: O(1)
+        return lo

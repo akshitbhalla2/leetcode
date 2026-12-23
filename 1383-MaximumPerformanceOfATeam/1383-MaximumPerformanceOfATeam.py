@@ -1,7 +1,10 @@
-# Last updated: 11/15/2026, 5:21:28 PM
+# Last updated: 4/19/2026, 11:22:23 PM
 class Solution:
     def maxPerformance(self, n: int, speed: List[int], efficiency: List[int], k: int) -> int:
 
+        # # Approach 1: Repeated sorting and selection
+        # # Time: O(n^2 + nk), O(n^2) worst case
+        # # Space: O(n)
         # MOD = 10**9 + 7
 
         # speed_sorted_index = sorted(range(n), key = lambda x: speed[x])
@@ -36,6 +39,9 @@ class Solution:
 
         # return max(productions) % MOD
 
+        # Approach 2: Sort by efficiency and keep the k fastest in a min-heap
+        # Time: O(n log n + n log k)
+        # Space: O(n)
         import heapq
 
         MOD = 10**9 + 7

@@ -11,6 +11,10 @@ class Solution:
         inorder_idx = {val: i for i, val in enumerate(inorder)}
         post_idx = len(postorder) - 1
 
+        # Approach 1: Recursive tree construction with an inorder index map
+        # Time: O(n)
+        # Space: O(n) for the map, tree, and recursion stack
+        # A skewed tree can make recursion depth O(n) and exceed Python's recursion limit.
         def build(left, right):
             nonlocal post_idx
 

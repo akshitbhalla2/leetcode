@@ -7,6 +7,10 @@ class Solution:
         # size = [1] * (n + 1)
         # rank = [0] * (n + 1)
 
+        # Approach 1: Union-Find with path compression
+        # Time: O(n log n) amortized with path compression only
+        # Space: O(n)
+        # The active naive union can create deep chains that exceed Python's recursion limit.
         def find(x):
             # Path compression: O(α(n)) amortized with union by size/rank
             if parent[x] != x:

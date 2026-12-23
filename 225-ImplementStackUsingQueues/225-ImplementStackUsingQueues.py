@@ -4,7 +4,9 @@ from collections import deque
 # Stack: read, write, and remove all happen at the top.
 # Queue: write at the rear; read and remove at the front.
 
-# # push: O(1), pop: O(n), top: O(n)
+# # Approach 1: One queue; rotate on pop
+# # Time: push O(1); pop/top O(n); empty O(1)
+# # Space: O(n)
 # class MyStack:
 
 #     def __init__(self):
@@ -26,7 +28,9 @@ from collections import deque
 #     def empty(self) -> bool:
 #         return not self.queue
 
-# push: O(n), pop: O(1), top: O(1)
+# Approach 2: One queue; rotate on push
+# Time: push O(n); pop/top/empty O(1)
+# Space: O(n)
 class MyStack:
 
     def __init__(self):

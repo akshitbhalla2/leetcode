@@ -2,8 +2,14 @@
 class Solution:
     def countBits(self, n: int) -> list[int]:
 
+        # # Approach 1: Convert each number to binary and count
+        # # Time: O(n log n)
+        # # Space: O(n) for the output
         # return [bin(i).count("1") for i in range(n+1)]
 
+        # # Approach 2: Brian Kernighan's algorithm for each number
+        # # Time: O(n log n) worst case
+        # # Space: O(n) for the output
         # sums = []
         # for i in range(n + 1):
         #     count = 0
@@ -17,7 +23,9 @@ class Solution:
 
         # return sums
 
-        # Tabulation (bottom-up DP):
+        # Approach 3: Tabulation
+        # Time: O(n)
+        # Space: O(n)
         dp = [0] * (n + 1)
         sub = 1
 
@@ -29,7 +37,9 @@ class Solution:
 
         return dp
 
-        # Memoization alternative (top-down DP):
+        # # Approach 4: Memoization
+        # # Time: O(n)
+        # # Space: O(n) for the memo and output, plus O(log n) recursion stack
         # memo = {0: 0}
 
         # def dfs(num):

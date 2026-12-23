@@ -2,6 +2,9 @@
 class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
 
+        # Approach 1: Character-frequency map
+        # Time: O(n + m)
+        # Space: O(n + m)
         if len(s) != len(t):
             return False
 

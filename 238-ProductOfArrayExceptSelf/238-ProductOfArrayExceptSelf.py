@@ -2,6 +2,9 @@
 class Solution:
     def productExceptSelf(self, nums: list[int]) -> list[int]:
 
+        # Approach 1: Prefix and suffix products
+        # Time: O(n)
+        # Space: O(1) auxiliary, excluding the O(n) output
         n = len(nums)
         answer = [1] * n
 

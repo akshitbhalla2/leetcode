@@ -7,6 +7,9 @@
 class Solution:
     def pairSum(self, head: ListNode | None) -> int:
 
+        # Approach 1: Find the midpoint, reverse the second half, then pair
+        # Time: O(n)
+        # Space: O(1)
         # Find middle
         slow, fast = head, head
         while fast and fast.next:

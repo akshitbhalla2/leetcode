@@ -2,6 +2,9 @@
 class Solution:
     def lengthOfLongestSubstring(self, s: str) -> int:
 
+        # Approach 1: Sliding window with last-seen indices
+        # Time: O(n)
+        # Space: O(min(n, alphabet size))
         max_length = 0
         left = 0
 

@@ -6,6 +6,9 @@ class Trie:
 
 class WordDictionary:
 
+    # Approach 1: Trie with DFS for wildcard searches
+    # Time: addWord O(L); search O(26^L) worst case for a word of length L
+    # Space: O(T) for stored words; O(L) recursion stack per search
     def __init__(self):
         self.root = Trie()
 

@@ -2,27 +2,32 @@
 class Solution:
     def countSubstrings(self, s: str) -> int:
 
-        # count = 0
+        # Approach 1: Expand around each possible center
+        # Time: O(n^2)
+        # Space: O(1)
+        count = 0
 
-        # def expand(l, r):
-        #     c = 0
-        #     while (l >= 0) and (r < len(s)) and (s[l] == s[r]):
-        #         c += 1
-        #         l -= 1
-        #         r += 1
+        def expand(l, r):
+            c = 0
+            while (l >= 0) and (r < len(s)) and (s[l] == s[r]):
+                c += 1
+                l -= 1
+                r += 1
 
-        #     return c
+            return c
 
-        # for i in range(len(s)):
-        #     odd = expand(i, i)
-        #     even = expand(i, i + 1)
+        for i in range(len(s)):
+            odd = expand(i, i)
+            even = expand(i, i + 1)
 
-        #     count += odd + even
+            count += odd + even
 
-        # return count
+        return count
 
 
-        # # Manacher's Algorithm: O(n)
+        # # Approach 2: Manacher's algorithm
+        # # Time: O(n)
+        # # Space: O(n)
 
         # t = "^#" + "#".join(s) + "#$"
         # p = [0] * len(t)
@@ -47,20 +52,24 @@ class Solution:
 
         # return count
 
-        # Tabulation (dynamic programming): O(n^2)
-        n = len(s)
-        dp = [[False] * n for _ in range(n)]
-        count = 0
+        # # Approach 3: Tabulation
+        # # Time: O(n^2)
+        # # Space: O(n^2)
+        # n = len(s)
+        # dp = [[False] * n for _ in range(n)]
+        # count = 0
+        #
+        # for i in range(n-1, -1, -1):
+        #     for j in range(i, n):
+        #         if s[i] == s[j] and (j-i <= 2 or dp[i+1][j-1]):
+        #             dp[i][j] = True
+        #             count += 1
+        #
+        # return count
 
-        for i in range(n-1, -1, -1):
-            for j in range(i, n):
-                if s[i] == s[j] and (j-i <= 2 or dp[i+1][j-1]):
-                    dp[i][j] = True
-                    count += 1
-
-        return count
-
-        # Memoization alternative (top-down DP):
+        # # Approach 4: Memoization
+        # # Time: O(n^2)
+        # # Space: O(n^2) for the memo, plus O(n) recursion stack
         # memo = {}
 
         # def is_palindrome(i, j):

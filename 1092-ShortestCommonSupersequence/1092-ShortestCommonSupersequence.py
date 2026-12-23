@@ -2,7 +2,10 @@
 class Solution:
     def shortestCommonSupersequence(self, str1: str, str2: str) -> str:
 
-        # # Memoization
+        # # Approach 1: Memoization
+        # # Time: O(m * n * (m + n)) due to constructing strings for each state
+        # # Space: O(m * n * (m + n)) for memoized strings, plus O(m + n) recursion stack
+        # # Note: recursion depth can reach O(len(str1) + len(str2)) and exceed Python's recursion limit.
         # memo = {}
 
         # def dfs(i, j):
@@ -28,8 +31,10 @@ class Solution:
 
         # return dfs(0, 0)
 
-        # Tabulation
+        # Approach 2: Tabulation
         m, n = len(str1), len(str2)
+        # Time: O(m * n)
+        # Space: O(m * n), including the DP table
         dp = [[0] * (n + 1) for _ in range(m + 1)]
 
         for i in range(m - 1, -1, -1):
@@ -58,3 +63,8 @@ class Solution:
         result.extend(str2[j:])
 
         return "".join(result)
+
+        # # Approach 3: Hirschberg's algorithm for SCS reconstruction (not implemented)
+        # # Time: O(m * n)
+        # # Space: O(min(m, n)) DP workspace, O(log(max(m, n) + 1)) recursion stack,
+        # # and O(m + n) for the LCS and SCS output

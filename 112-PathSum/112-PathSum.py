@@ -16,4 +16,8 @@ class Solution:
         if not (root.left or root.right):
             return targetSum == 0
 
+        # Approach 1: Recursive depth-first search
+        # Time: O(n) worst case
+        # Space: O(h) recursion stack; O(n) worst case
+        # A skewed tree can make recursion depth O(n) and exceed Python's recursion limit.
         return self.hasPathSum(root.left, targetSum) or self.hasPathSum(root.right, targetSum)

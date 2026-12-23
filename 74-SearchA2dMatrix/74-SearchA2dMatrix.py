@@ -1,6 +1,9 @@
 # Last updated: 11/27/2026, 2:42:22 AM
 class Solution:
     def searchMatrix(self, matrix: list[list[int]], target: int) -> bool:
+        # Approach 1: Binary search over the flattened matrix
+        # Time: O(log(rows * cols))
+        # Space: O(1)
         rows = len(matrix)
         cols = len(matrix[0])
 

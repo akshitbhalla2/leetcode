@@ -3,6 +3,9 @@ import math
 
 class Solution:
     def minEatingSpeed(self, piles: list[int], h: int) -> int:
+        # Approach 1: Binary search on the eating speed
+        # Time: O(n log M), where M is the largest pile
+        # Space: O(1)
         lt = 1
         rt = max(piles)
 

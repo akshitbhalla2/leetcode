@@ -2,6 +2,9 @@
 class Solution:
     def numOfSubarrays(self, arr: list[int], k: int, threshold: int) -> int:
 
+        # Approach 1: Sliding window
+        # Time: O(n)
+        # Space: O(k) for the initial slice
         total = sum(arr[:k])
         count = int(total >= k * threshold)
 

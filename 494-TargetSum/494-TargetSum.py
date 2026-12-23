@@ -2,7 +2,9 @@
 class Solution:
     def findTargetSumWays(self, nums: list[int], target: int) -> int:
 
-        # # Memoization
+        # # Approach 1: Memoization
+        # # Time: O(n * (total + 1)), where total = sum(nums)
+        # # Space: O(n * (total + 1)) for the memo, plus O(n) recursion stack
         # total = sum(nums)
 
         # if abs(target) > total or (total + target) % 2:
@@ -26,7 +28,7 @@ class Solution:
 
         # return dfs(0, goal)
 
-        # Tabulation (space optimized)
+        # Approach 2: Tabulation (space optimized)
         total = sum(nums)
 
         if abs(target) > total or (total + target) % 2:
@@ -34,6 +36,8 @@ class Solution:
 
         goal = (total + target) // 2
 
+        # Time: O(n * (goal + 1))
+        # Space: O(goal + 1)
         dp = [0] * (goal + 1)
         dp[0] = 1
 

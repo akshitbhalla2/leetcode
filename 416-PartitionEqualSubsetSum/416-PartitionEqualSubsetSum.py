@@ -2,7 +2,9 @@
 class Solution:
     def canPartition(self, nums: list[int]) -> bool:
 
-        # # Memoization
+        # # Approach 1: Memoization
+        # # Time: O(n * target)
+        # # Space: O(n * target) for the memo, plus O(n) recursion stack
         # total = sum(nums)
 
         # if total % 2:
@@ -26,13 +28,15 @@ class Solution:
 
         # return dfs(0, target)
 
-        # Tabulation (Space Optimized)
+        # Approach 2: Tabulation (space optimized)
         total = sum(nums)
 
         if total % 2:
             return False
 
         target = total // 2
+        # Time: O(n * target)
+        # Space: O(target)
         dp = [False] * (target + 1)
         dp[0] = True
 

@@ -2,6 +2,9 @@
 class Solution:
     def subarraySum(self, nums: List[int], k: int) -> int:
 
+        # Approach 1: Prefix-sum frequency map
+        # Time: O(n) average
+        # Space: O(n)
         seen = {0: 1}
         count = 0
 

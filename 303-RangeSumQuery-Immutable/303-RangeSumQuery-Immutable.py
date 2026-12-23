@@ -1,6 +1,9 @@
 # Last updated: 12/5/2026, 1:17:24 AM
 class NumArray:
 
+    # Approach 1: Prefix sums
+    # Time: __init__ O(n); sumRange O(1)
+    # Space: O(n)
     def __init__(self, nums: list[int]):
         self.nums = []
         total = 0

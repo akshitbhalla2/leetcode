@@ -5,6 +5,9 @@ from collections import defaultdict, deque
 class Solution:
     def checkIfPrerequisite(self, numCourses: int, prerequisites: list[list[int]], queries: list[list[int]]) -> list[bool]:
 
+        # Approach 1: Topological order with prerequisite-set propagation
+        # Time: O(V + E + V * E + Q)
+        # Space: O(V^2 + E), excluding the returned query results
         def topologicalSort(n, edges):
             # BFS - Kahn's Algorithm
 

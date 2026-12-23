@@ -10,6 +10,9 @@ from collections import deque
 class Solution:
     def levelOrder(self, root: TreeNode | None) -> list[list[int]]:
 
+        # Approach 1: Breadth-first search
+        # Time: O(n)
+        # Space: O(n), including the result
         if not root:
             return []
 

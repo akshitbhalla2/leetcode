@@ -2,13 +2,9 @@
 class Solution:
     def climbStairs(self, n: int) -> int:
 
-        # Tabulation (space optimized): O(n) time, O(1) space
-        prev, curr = 1, 1
-        for _ in range(n - 1):
-            prev, curr = curr, prev + curr
-        return curr
-
-        # Memoization:
+        # # Approach 1: Memoization
+        # # Time: O(n)
+        # # Space: O(n) for the memo and recursion stack
         # memo = {}
 
         # def dfs(step):
@@ -21,3 +17,12 @@ class Solution:
         #     return memo[step]
 
         # return dfs(0)
+
+        # Approach 2: Tabulation (space optimized)
+        # Observations: ways(n) = ways(n - 1) + ways(n - 2), with ways(0) = ways(1) = 1.
+        # Time: O(n)
+        # Space: O(1)
+        prev, curr = 1, 1
+        for _ in range(n - 1):
+            prev, curr = curr, prev + curr
+        return curr

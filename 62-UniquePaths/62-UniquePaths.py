@@ -2,7 +2,9 @@
 class Solution:
     def uniquePaths(self, m: int, n: int) -> int:
 
-        # Tabulation (space optimized): O(mn) time, O(min(m, n)) space
+        # Approach 1: Tabulation (space optimized)
+        # Time: O(m * n)
+        # Space: O(min(m, n))
         rows, cols = max(m, n), min(m, n)
         dp = [1] * cols
 
@@ -12,7 +14,9 @@ class Solution:
 
         return dp[-1]
 
-        # Memoization:
+        # # Approach 2: Memoization
+        # # Time: O(m * n)
+        # # Space: O(m * n) for the memo, plus O(m + n) recursion stack
         # memo = {}
 
         # def dfs(r, c):
@@ -26,3 +30,14 @@ class Solution:
 
         # return dfs(0, 0)
 
+        # # Approach 3: Binomial coefficient
+        # # Time: O(k) arithmetic operations, where k = min(m - 1, n - 1)
+        # # Space: O(1) auxiliary integers, excluding big-integer bit storage
+        # total_moves = m + n - 2
+        # k = min(m - 1, n - 1)
+        # paths = 1
+        #
+        # for i in range(1, k + 1):
+        #     paths = paths * (total_moves - k + i) // i
+        #
+        # return paths

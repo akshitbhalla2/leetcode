@@ -10,6 +10,9 @@ from collections import deque
 class Solution:
     def rightSideView(self, root: TreeNode | None) -> list[int]:
 
+        # Approach 1: Breadth-first search
+        # Time: O(n)
+        # Space: O(n), including the result
         if not root:
             return []
 

@@ -15,6 +15,9 @@ class TrieNode:
 class Solution:
     def findWords(self, board: list[list[str]], words: list[str]) -> list[str]:
 
+        # Approach 1: Trie-guided backtracking
+        # Time: O(T + R * C * L * 3^L) worst case, including path-string construction
+        # Space: O(T + L^2 + W * L) for the trie, search stack, and returned words
         root = TrieNode()
         for word in words:
             root.addWord(word)

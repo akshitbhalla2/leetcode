@@ -4,6 +4,9 @@ from collections import deque
 class Solution:
     def orangesRotting(self, grid: list[list[int]]) -> int:
 
+        # Approach 1: Multi-source breadth-first search
+        # Time: O(rows * cols)
+        # Space: O(rows * cols)
         rows, cols = len(grid), len(grid[0])
 
         roots = []

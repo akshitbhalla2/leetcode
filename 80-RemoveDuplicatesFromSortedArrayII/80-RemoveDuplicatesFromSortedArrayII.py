@@ -2,6 +2,9 @@
 class Solution:
     def removeDuplicates(self, nums: list[int]) -> int:
 
+        # Approach 1: Two pointers
+        # Time: O(n)
+        # Space: O(1)
         if len(nums) <= 1:
             return len(nums)
 

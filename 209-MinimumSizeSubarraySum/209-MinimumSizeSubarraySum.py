@@ -2,6 +2,9 @@
 class Solution:
     def minSubArrayLen(self, target: int, nums: list[int]) -> int:
 
+        # Approach 1: Sliding window
+        # Time: O(n)
+        # Space: O(1)
         min_length = float("inf")
         total = 0
         left = 0

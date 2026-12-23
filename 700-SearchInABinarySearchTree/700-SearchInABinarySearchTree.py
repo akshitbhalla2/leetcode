@@ -8,28 +8,22 @@
 class Solution:
     def searchBST(self, root: Optional[TreeNode], val: int) -> Optional[TreeNode]:
 
-        # Recursive approach:
-        # Time: O(h)
-        # Space: O(h) for the recursion stack
-        if not root:
-            return None
-
-        if root.val == val:
-            return root
-
-        elif root.val < val:
-            return self.searchBST(root.right, val)
-        
-        elif root.val > val:
-            return self.searchBST(root.left, val)
-
-        return None
-
-        # Iterative approach:
+        # Approach 1: Iterative search
         # Time: O(h)
         # Space: O(1) auxiliary
-        # def searchBST(self, root: Optional[TreeNode], val: int) -> Optional[TreeNode]:
-        #     node = root
-        #     while node and node.val != val:
-        #         node = node.left if val < node.val else node.right
-        #     return node
+        node = root
+        while node and node.val != val:
+            node = node.left if val < node.val else node.right
+        return node
+
+        # # Approach 2: Recursive search
+        # # Time: O(h)
+        # # Space: O(h) for the recursion stack
+        # # A skewed BST can make recursion depth O(n) and exceed Python's recursion limit.
+        # if not root:
+        #     return None
+        # if root.val == val:
+        #     return root
+        # if root.val < val:
+        #     return self.searchBST(root.right, val)
+        # return self.searchBST(root.left, val)

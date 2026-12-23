@@ -10,7 +10,9 @@ class Solution:
 
         # A unique binary tree exists only if it is full (all nodes have 0 or 2 children)
 
-        # ---------- Case 1: Node with one child always pick LEFT ----------
+        # Approach 1: Recursive construction; assign a single child to the left
+        # Time: O(n)
+        # Space: O(n) for the index map, recursion stack, and tree
         postorder_idx = {val: i for i, val in enumerate(postorder)}
         pre_idx = 0
 
@@ -38,7 +40,9 @@ class Solution:
 
         return build(0, len(postorder) - 1)
 
-        # ---------- Case 2: Node with one child always pick RIGHT ----------
+        # # Approach 2: Recursive construction; assign a single child to the right
+        # # Time: O(n)
+        # # Space: O(n) for the index map, recursion stack, and tree
         # preorder_idx = {val: i for i, val in enumerate(preorder)}
         # post_idx = len(postorder) - 1
         #

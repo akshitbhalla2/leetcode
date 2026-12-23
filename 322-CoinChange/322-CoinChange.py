@@ -2,7 +2,10 @@
 class Solution:
     def coinChange(self, coins: list[int], amount: int) -> int:
 
-        # # Memoization
+        # # Approach 1: Memoization
+        # # Time: O(c * (amount + 1)), where c is the number of coin denominations
+        # # Space: O(c * (amount + 1)) for the memo, plus O(amount + c) recursion stack
+        # # Note: recursion depth can reach O(amount) and exceed Python's recursion limit.
         # memo = {}
 
         # def dfs(i, remaining):
@@ -27,7 +30,9 @@ class Solution:
         # result = dfs(0, amount)
         # return result if result != float('inf') else -1
 
-        # Tabulation (space optimized)
+        # Approach 2: Tabulation (space optimized)
+        # Time: O(c * (amount + 1))
+        # Space: O(amount + 1)
         dp = [float('inf')] * (amount + 1)
         dp[0] = 0
 

@@ -21,6 +21,9 @@ class UnionFind:
 class Solution:
     def findCriticalAndPseudoCriticalEdges(self, n: int, edges: list[list[int]]) -> list[list[int]]:
 
+        # Approach 1: Re-run Kruskal with each edge skipped or forced
+        # Time: O(E^2 log V)
+        # Space: O(V + E)
         edges = [(u, v, w, i) for i, (u, v, w) in enumerate(edges)]
         edges.sort(key=lambda x: x[2])
 
@@ -48,3 +51,10 @@ class Solution:
                 pseudo.append(i)
 
         return [critical, pseudo]
+
+        # # Approach 2: Equal-weight groups with bridge-finding after contraction
+        # # Time: O(E * log(E) + E * alpha(V))
+        # # Space: O(V + E)
+        # # Contract components formed by lower-weight edges. In each weight group,
+        # # bridges in the contracted graph are critical; non-bridges are pseudo-critical.
+        # # Build the temporary graph only from edges joining distinct components.

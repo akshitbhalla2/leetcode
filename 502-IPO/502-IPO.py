@@ -4,6 +4,9 @@ import heapq
 class Solution:
     def findMaximizedCapital(self, k: int, w: int, profits: list[int], capital: list[int]) -> int:
 
+        # Approach 1: Sort by required capital and use a max-heap for available profits
+        # Time: O(n log n + k log n)
+        # Space: O(n)
         projects = sorted(zip(capital, profits))
         n = len(capital)
         max_heap = []

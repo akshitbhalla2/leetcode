@@ -3,6 +3,7 @@ class UnionFind:
     def __init__(self, n):
         self.parent = list(range(n))
 
+    # A deep parent chain can make recursion depth O(n) before path compression.
     def find(self, x):
         if self.parent[x] != x:
             self.parent[x] = self.find(self.parent[x])
@@ -21,6 +22,9 @@ class UnionFind:
 class Solution:
     def accountsMerge(self, accounts: list[list[str]]) -> list[list[str]]:
 
+        # Approach 1: Union-Find to group accounts by shared email
+        # Time: O(T log A + T log T), where T is the number of emails and A the accounts
+        # Space: O(T + A)
         uf = UnionFind(len(accounts))
         emailToAccount = {}
 

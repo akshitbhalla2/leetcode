@@ -5,6 +5,9 @@ from collections import defaultdict, deque
 class Solution:
     def findOrder(self, numCourses: int, prerequisites: list[list[int]]) -> list[int]:
 
+        # Approach 1: Kahn's topological sort
+        # Time: O(V + E)
+        # Space: O(V + E), including the returned order
         def topologicalSort(n, edges):
             # BFS - Kahn's Algorithm
 

@@ -2,6 +2,9 @@
 class Solution:
     def letterCombinations(self, digits: str) -> list[str]:
 
+        # Approach 1: Backtracking
+        # Time: O(4^d * d), where d is the number of digits
+        # Space: O(4^d * d) including results; O(d) auxiliary recursion space
         if not digits:
             return []
 

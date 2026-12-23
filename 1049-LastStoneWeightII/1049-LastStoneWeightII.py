@@ -2,7 +2,9 @@
 class Solution:
     def lastStoneWeightII(self, stones: list[int]) -> int:
 
-        # # Memoization
+        # # Approach 1: Memoization
+        # # Time: O(n * (target + 1))
+        # # Space: O(n * (target + 1)) for the memo, plus O(n) recursion stack
         # target = sum(stones) // 2
 
         # memo = {}
@@ -29,9 +31,11 @@ class Solution:
 
         # return sum(stones) - 2 * best
 
-        # Tabulation
+        # Approach 2: Tabulation (space optimized)
         target = sum(stones) // 2
 
+        # Time: O(n * (target + 1))
+        # Space: O(target + 1)
         dp = [0] * (target + 1)
 
         for stone in stones:

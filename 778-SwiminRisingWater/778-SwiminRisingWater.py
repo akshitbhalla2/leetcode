@@ -5,6 +5,9 @@ import heapq
 class Solution:
     def swimInWater(self, grid: list[list[int]]) -> int:
 
+        # Approach 1: Dijkstra's algorithm for the minimax path
+        # Time: O(n^2 log n)
+        # Space: O(n^2)
         # Observation:
         # Many ways to go from (0, 0) to (n - 1, n - 1) but the path whose maximum elevation is the minimum is the best (minimax path problem)
 

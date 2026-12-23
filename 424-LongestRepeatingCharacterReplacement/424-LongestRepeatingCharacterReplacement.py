@@ -3,6 +3,9 @@
 class Solution:
     def characterReplacement(self, s: str, k: int) -> int:
 
+        # Approach 1: Sliding window with character frequencies
+        # Time: O(n * sigma), where sigma is the number of distinct characters
+        # Space: O(sigma)
         max_length = 0
         left = 0
         freq = {}

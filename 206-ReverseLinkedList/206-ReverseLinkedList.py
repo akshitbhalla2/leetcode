@@ -7,6 +7,9 @@
 class Solution:
     def reverseList(self, head: ListNode | None) -> ListNode | None:
 
+        # Approach 1: Iterative pointer reversal
+        # Time: O(n)
+        # Space: O(1)
         if not head:
             return
 

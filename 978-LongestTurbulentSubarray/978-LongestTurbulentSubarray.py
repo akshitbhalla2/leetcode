@@ -2,6 +2,35 @@
 class Solution:
     def maxTurbulenceSize(self, arr: list[int]) -> int:
 
+        # # Approach 1: Memoization
+        # Time: O(n)
+        # Space: O(n) for the memo and recursion stack
+        # Note: recursion depth can reach n and exceed Python's recursion limit.
+        # memo = {}
+        #
+        # def dfs(i, direction):
+        #     if i == 0:
+        #         return 1
+        #
+        #     key = (i, direction)
+        #     if key not in memo:
+        #         if direction == 1 and arr[i] > arr[i - 1]:
+        #             memo[key] = dfs(i - 1, -1) + 1
+        #         elif direction == -1 and arr[i] < arr[i - 1]:
+        #             memo[key] = dfs(i - 1, 1) + 1
+        #         else:
+        #             memo[key] = 1
+        #     return memo[key]
+        #
+        # return max(
+        #     dfs(i, direction)
+        #     for i in range(len(arr))
+        #     for direction in (1, -1)
+        # )
+
+        # Approach 2: Tabulation (space optimized)
+        # Time: O(n)
+        # Space: O(1)
         max_length = 1
         left = 0
         prev = 0

@@ -17,12 +17,15 @@ def bisect_left(nums, target, lo=0):
 
 class MyCalendar:
 
+    # Approach 1: Sorted list with binary-search insertion point
+    # Time: O(n) per booking, due to list insertion
+    # Space: O(n) for stored bookings
     def __init__(self):
         self.bookings = []
 
     def book(self, startTime: int, endTime: int) -> bool:
 
-        # Sorted list + bisect
+        # Find the insertion point in O(log n); list insertion dominates at O(n).
         i = bisect_left(self.bookings, (startTime, endTime))
 
         if i > 0 and self.bookings[i - 1][1] > startTime:

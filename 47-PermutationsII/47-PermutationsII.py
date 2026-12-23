@@ -2,6 +2,9 @@
 class Solution:
     def permuteUnique(self, nums: list[int]) -> list[list[int]]:
 
+        # Approach 1: Backtracking with duplicate skipping
+        # Time: O(n * n!) worst case, including copying each permutation
+        # Space: O(n * n!) for the output; O(n) auxiliary recursion/path space
         nums.sort()
         result = []
         subset = []

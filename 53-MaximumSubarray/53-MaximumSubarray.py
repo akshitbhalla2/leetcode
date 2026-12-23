@@ -10,14 +10,20 @@ class Solution:
         # (including a negative number to an existing window will always bring down the current sum so a new window never starts there)
         # Therefore, dp[i] = max(nums[i], dp[i - 1] + nums[i]) with base case dp[0] = nums[0]
 
-        # Space-optimized tabulation (Kadane's algorithm):
+        # Approach 1: Tabulation (space optimized)
+        # Time: O(n)
+        # Space: O(1)
         current = maximum = nums[0]
-        for num in nums[1:]:
+        for i in range(1, len(nums)):
+            num = nums[i]
             current = max(num, current + num)
             maximum = max(maximum, current)
 
         return maximum
 
+        # # Approach 2: Kadane's algorithm with subarray reconstruction
+        # # Time: O(n)
+        # # Space: O(n) for the returned slice; O(1) auxiliary
         # current = maximum = nums[0]
 
         # start = best_start = best_end = 0
@@ -37,6 +43,9 @@ class Solution:
         # return nums[best_start:best_end + 1]
 
 
+        # # Approach 3: Divide and conquer
+        # # Time: O(n log n)
+        # # Space: O(log n) recursion stack
         # def dfs(left, right):
         #     if left == right:
         #         return nums[left]
@@ -65,6 +74,9 @@ class Solution:
         # return dfs(0, len(nums) - 1)
 
 
+        # # Approach 4: Divide and conquer with subarray reconstruction
+        # # Time: O(n log n)
+        # # Space: O(log n) recursion stack, plus O(n) for the returned slice
         # def dfs(left, right):
         #     if left == right:
         #         return nums[left], left, right
@@ -103,8 +115,10 @@ class Solution:
         # return nums[start:end + 1]
 
 
-        # Memoization alternative (top-down DP):
-        # Educational only: recursion depth can exceed Python's limit for large inputs.
+        # # Approach 5: Memoization
+        # # Time: O(n)
+        # # Space: O(n) for the memo and recursion stack
+        # # Recursion depth can exceed Python's limit for large inputs.
         # memo = {}
 
         # def dfs(i):

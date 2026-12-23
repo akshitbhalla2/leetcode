@@ -7,9 +7,10 @@
 #         self.right = right
 class Solution:
     def insertIntoBST(self, root: TreeNode | None, val: int) -> TreeNode | None:
-        # Recursive approach:
+        # Approach 1: Recursive insertion
         # Time: O(h)
         # Space: O(h) for the recursion stack
+        # A skewed BST can make recursion depth O(n) and exceed Python's recursion limit.
         if not root:
             return TreeNode(val)
 
@@ -20,25 +21,24 @@ class Solution:
 
         return root
 
-        # Iterative approach:
-        # Time: O(h)
-        # Space: O(1) auxiliary
-        # def insertIntoBST(self, root: TreeNode | None, val: int) -> TreeNode | None:
-        #     if not root:
-        #         return TreeNode(val)
+        # # Approach 2: Iterative insertion
+        # # Time: O(h)
+        # # Space: O(1) auxiliary
+        # if not root:
+        #     return TreeNode(val)
         #
-        #     node = root
-        #     while True:
-        #         if val < node.val:
-        #             if not node.left:
-        #                 node.left = TreeNode(val)
-        #                 break
-        #             node = node.left
-        #         elif val > node.val:
-        #             if not node.right:
-        #                 node.right = TreeNode(val)
-        #                 break
-        #             node = node.right
-        #         else:
+        # node = root
+        # while True:
+        #     if val < node.val:
+        #         if not node.left:
+        #             node.left = TreeNode(val)
         #             break
-        #     return root
+        #         node = node.left
+        #     elif val > node.val:
+        #         if not node.right:
+        #             node.right = TreeNode(val)
+        #             break
+        #         node = node.right
+        #     else:
+        #         break
+        # return root
