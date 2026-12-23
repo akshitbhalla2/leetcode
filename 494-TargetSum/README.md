@@ -1,4 +1,9 @@
-# Target Sum
+# 494. Target Sum
+
+**Difficulty:** Medium<br>
+[View on LeetCode](https://leetcode.com/problems/target-sum/)
+
+---
 
 Given an integer array `nums` and an integer `target`, assign either `+` or `-` to each number and return the number of assignments whose sum equals `target`.
 

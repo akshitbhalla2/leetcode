@@ -1,4 +1,9 @@
-# Course Schedule IV
+# 1462. Course Schedule IV
+
+**Difficulty:** Medium<br>
+[View on LeetCode](https://leetcode.com/problems/course-schedule-iv/)
+
+---
 
 Given course prerequisites and queries, determine whether each queried course is a prerequisite of another course.
 

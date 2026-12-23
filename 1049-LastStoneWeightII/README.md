@@ -1,4 +1,9 @@
-# Last Stone Weight II
+# 1049. Last Stone Weight II
+
+**Difficulty:** Medium<br>
+[View on LeetCode](https://leetcode.com/problems/last-stone-weight-ii/)
+
+---
 
 Given a set of stones with positive integer weights, repeatedly choose two stones and smash them together. If their weights are equal, both are destroyed; otherwise, the lighter stone is destroyed and the heavier stone's weight is reduced by the lighter stone's weight. Return the smallest possible weight of the last remaining stone, or `0` if no stones remain.
 

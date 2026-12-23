@@ -1,4 +1,9 @@
-# Coin Change II
+# 518. Coin Change II
+
+**Difficulty:** Medium<br>
+[View on LeetCode](https://leetcode.com/problems/coin-change-ii/)
+
+---
 
 Given an integer `amount` and an array of coin denominations `coins`, return the number of combinations that make up `amount`. There is an unlimited supply of each coin, and combinations that differ only in order count as the same combination.
 

@@ -1,4 +1,9 @@
-# Partition Equal Subset Sum
+# 416. Partition Equal Subset Sum
+
+**Difficulty:** Medium<br>
+[View on LeetCode](https://leetcode.com/problems/partition-equal-subset-sum/)
+
+---
 
 Given an integer array `nums`, return `True` if it can be partitioned into two subsets with equal sums; otherwise, return `False`.
 

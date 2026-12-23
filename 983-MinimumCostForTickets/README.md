@@ -1,4 +1,9 @@
-# Minimum Cost For Tickets
+# 983. Minimum Cost For Tickets
+
+**Difficulty:** Medium<br>
+[View on LeetCode](https://leetcode.com/problems/minimum-cost-for-tickets/)
+
+---
 
 Given a list of travel days and the costs of 1-day, 7-day, and 30-day passes, return the minimum cost to cover every travel day.
 

@@ -1,4 +1,9 @@
-# My Calendar I
+# 729. My Calendar I
+
+**Difficulty:** Medium<br>
+[View on LeetCode](https://leetcode.com/problems/my-calendar-i/)
+
+---
 
 Implement a calendar that accepts an event only when its half-open interval `[startTime, endTime)` does not overlap any existing booking.
 

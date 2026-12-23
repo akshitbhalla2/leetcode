@@ -1,4 +1,9 @@
-# Shortest Common Supersequence
+# 1092. Shortest Common Supersequence
+
+**Difficulty:** Hard<br>
+[View on LeetCode](https://leetcode.com/problems/shortest-common-supersequence/)
+
+---
 
 Return a shortest string that contains both input strings as subsequences, preserving the character order of each.
 

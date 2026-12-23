@@ -1,4 +1,9 @@
-# Min Cost to Connect All Points
+# 1584. Min Cost to Connect All Points
+
+**Difficulty:** Medium<br>
+[View on LeetCode](https://leetcode.com/problems/min-cost-to-connect-all-points/)
+
+---
 
 Given points on a 2D plane, connect all points with edges whose costs are their Manhattan distances. Return the minimum total cost that makes the points connected.
 

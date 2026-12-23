@@ -1,4 +1,9 @@
-# Sliding Window Median
+# 480. Sliding Window Median
+
+**Difficulty:** Hard<br>
+[View on LeetCode](https://leetcode.com/problems/sliding-window-median/)
+
+---
 
 Given an integer array and a window size `k`, return the median of each contiguous window as it slides from left to right.
 

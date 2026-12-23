@@ -1,4 +1,9 @@
-# Course Schedule II
+# 210. Course Schedule II
+
+**Difficulty:** Medium<br>
+[View on LeetCode](https://leetcode.com/problems/course-schedule-ii/)
+
+---
 
 Given a number of courses and prerequisite pairs, return an ordering in which all courses can be completed. Return an empty list if no valid ordering exists.
 

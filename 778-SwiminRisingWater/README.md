@@ -1,4 +1,9 @@
-# Swim in Rising Water
+# 778. Swim in Rising Water
+
+**Difficulty:** Hard<br>
+[View on LeetCode](https://leetcode.com/problems/swim-in-rising-water/)
+
+---
 
 Given an `n x n` grid of unique elevations, return the minimum water level needed to travel from the top-left cell to the bottom-right cell, moving between adjacent cells.
 

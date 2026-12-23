@@ -1,4 +1,9 @@
-# Ones and Zeroes
+# 474. Ones and Zeroes
+
+**Difficulty:** Medium<br>
+[View on LeetCode](https://leetcode.com/problems/ones-and-zeroes/)
+
+---
 
 Given an array of binary strings `strs` and two integers `m` and `n`, return the size of the largest subset containing at most `m` zeroes and `n` ones.
 
