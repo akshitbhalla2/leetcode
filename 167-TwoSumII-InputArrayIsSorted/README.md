@@ -1,6 +1,8 @@
 # 167. Two Sum II - Input Array Is Sorted
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Two Pointers<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)
 
 ---

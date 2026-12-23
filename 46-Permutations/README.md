@@ -1,6 +1,8 @@
 # 46. Permutations
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Permutations<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/permutations/)
 
 ---

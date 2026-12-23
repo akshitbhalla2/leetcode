@@ -1,6 +1,8 @@
 # 230. Kth Smallest Element in a BST
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Basic — DFS<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/kth-smallest-element-in-a-bst/)
 
 ---

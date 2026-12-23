@@ -1,6 +1,8 @@
 # 295. Find Median from Data Stream
 
 **Difficulty:** Hard<br>
+**NeetCode course:** Advanced — Two Heaps<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/find-median-from-data-stream/)
 
 ---

@@ -1,6 +1,8 @@
 # 77. Combinations
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Combinations<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/combinations/)
 
 ---

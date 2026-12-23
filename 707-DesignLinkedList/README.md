@@ -1,6 +1,7 @@
 # 707. Design Linked List
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Basic — Doubly Linked Lists<br>
 [View on LeetCode](https://leetcode.com/problems/design-linked-list/)
 
 ---

@@ -1,6 +1,8 @@
 # 209. Minimum Size Subarray Sum
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Sliding Window Variable Size<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/minimum-size-subarray-sum/)
 
 ---

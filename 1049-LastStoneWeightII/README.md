@@ -1,6 +1,8 @@
 # 1049. Last Stone Weight II
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — 0/1 Knapsack<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/last-stone-weight-ii/)
 
 ---

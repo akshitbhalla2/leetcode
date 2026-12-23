@@ -1,6 +1,8 @@
 # 994. Rotting Oranges
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Basic — Matrix BFS<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/rotting-oranges/)
 
 ---

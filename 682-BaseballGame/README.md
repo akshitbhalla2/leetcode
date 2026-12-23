@@ -1,6 +1,8 @@
 # 682. Baseball Game
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Basic — Stacks<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/baseball-game/)
 
 ---

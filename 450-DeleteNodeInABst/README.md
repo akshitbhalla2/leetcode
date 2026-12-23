@@ -1,6 +1,8 @@
 # 450. Delete Node in a BST
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Basic — BST Insert and Remove<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/delete-node-in-a-bst/)
 
 ---

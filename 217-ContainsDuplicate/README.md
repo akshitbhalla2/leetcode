@@ -1,6 +1,8 @@
 # 217. Contains Duplicate
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Basic — Hash Usage<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/contains-duplicate/)
 
 ---

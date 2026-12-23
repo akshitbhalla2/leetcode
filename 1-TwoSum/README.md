@@ -1,6 +1,8 @@
 # 1. Two Sum
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Basic — Hash Usage<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/two-sum/)
 
 ---

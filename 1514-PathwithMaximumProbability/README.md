@@ -1,6 +1,7 @@
 # 1514. Path with Maximum Probability
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Dijkstra's Algorithm<br>
 [View on LeetCode](https://leetcode.com/problems/path-with-maximum-probability/)
 
 ---

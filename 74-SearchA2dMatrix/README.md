@@ -1,6 +1,8 @@
 # 74. Search a 2D Matrix
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Basic — Search Array<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/search-a-2d-matrix/)
 
 ---

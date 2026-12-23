@@ -1,6 +1,7 @@
 # 876. Middle of the Linked List
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Advanced — Fast and Slow Pointers<br>
 [View on LeetCode](https://leetcode.com/problems/middle-of-the-linked-list/)
 
 ---

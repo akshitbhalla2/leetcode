@@ -1,6 +1,7 @@
 # 485. Max Consecutive Ones
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Basic — Static Arrays<br>
 [View on LeetCode](https://leetcode.com/problems/max-consecutive-ones/)
 
 ---

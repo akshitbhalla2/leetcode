@@ -1,6 +1,8 @@
 # 200. Number of Islands
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Basic — Matrix DFS<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/number-of-islands/)
 
 ---

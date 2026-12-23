@@ -1,6 +1,7 @@
 # 983. Minimum Cost For Tickets
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Unbounded Knapsack<br>
 [View on LeetCode](https://leetcode.com/problems/minimum-cost-for-tickets/)
 
 ---

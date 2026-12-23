@@ -1,6 +1,7 @@
 # 2130. Maximum Twin Sum of a Linked List
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Fast and Slow Pointers<br>
 [View on LeetCode](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/)
 
 ---

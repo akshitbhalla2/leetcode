@@ -1,6 +1,7 @@
 # 724. Find Pivot Index
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Advanced — Prefix Sums<br>
 [View on LeetCode](https://leetcode.com/problems/find-pivot-index/)
 
 ---

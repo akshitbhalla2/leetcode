@@ -1,6 +1,8 @@
 # 115. Distinct Subsequences
 
 **Difficulty:** Hard<br>
+**NeetCode course:** Advanced — Longest Common Subsequence<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/distinct-subsequences/)
 
 ---

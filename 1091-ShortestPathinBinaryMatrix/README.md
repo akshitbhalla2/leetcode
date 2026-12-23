@@ -1,6 +1,7 @@
 # 1091. Shortest Path in Binary Matrix
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Basic — Matrix BFS<br>
 [View on LeetCode](https://leetcode.com/problems/shortest-path-in-binary-matrix/)
 
 ---

@@ -1,6 +1,7 @@
 # 142. Linked List Cycle II
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Fast and Slow Pointers<br>
 [View on LeetCode](https://leetcode.com/problems/linked-list-cycle-ii/)
 
 ---

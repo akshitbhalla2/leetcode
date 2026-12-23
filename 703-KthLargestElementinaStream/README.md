@@ -1,6 +1,8 @@
 # 703. Kth Largest Element in a Stream
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Basic — Push and Pop<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/kth-largest-element-in-a-stream/)
 
 ---

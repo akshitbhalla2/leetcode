@@ -1,6 +1,7 @@
 # 516. Longest Palindromic Subsequence
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Palindromes<br>
 [View on LeetCode](https://leetcode.com/problems/longest-palindromic-subsequence/)
 
 ---

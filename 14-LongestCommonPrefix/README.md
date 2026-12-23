@@ -1,6 +1,7 @@
 # 14. Longest Common Prefix
 
 **Difficulty:** Easy<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/longest-common-prefix/)
 
 ---

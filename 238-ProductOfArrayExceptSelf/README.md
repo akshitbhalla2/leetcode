@@ -1,6 +1,8 @@
 # 238. Product of Array Except Self
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Prefix Sums<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/product-of-array-except-self/)
 
 ---

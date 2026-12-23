@@ -1,6 +1,7 @@
 # 733. Flood Fill
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Basic — Matrix DFS<br>
 [View on LeetCode](https://leetcode.com/problems/flood-fill/)
 
 ---

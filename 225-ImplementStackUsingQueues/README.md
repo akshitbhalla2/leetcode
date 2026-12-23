@@ -1,6 +1,8 @@
 # 225. Implement Stack using Queues
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Basic — Queues<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/implement-stack-using-queues/)
 
 ---

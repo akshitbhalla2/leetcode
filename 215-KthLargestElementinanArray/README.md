@@ -1,6 +1,8 @@
 # 215. Kth Largest Element in an Array
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Basic — Heapify<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/kth-largest-element-in-an-array/)
 
 ---

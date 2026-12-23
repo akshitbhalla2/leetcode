@@ -1,6 +1,8 @@
 # 42. Trapping Rain Water
 
 **Difficulty:** Hard<br>
+**NeetCode course:** Advanced — Two Pointers<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/trapping-rain-water/)
 
 ---

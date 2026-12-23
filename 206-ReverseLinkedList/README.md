@@ -1,6 +1,8 @@
 # 206. Reverse Linked List
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Basic — Singly Linked Lists<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/reverse-linked-list/)
 
 ---

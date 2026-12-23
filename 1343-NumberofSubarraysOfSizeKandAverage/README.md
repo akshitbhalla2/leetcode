@@ -1,6 +1,7 @@
 # 1343. Number of Sub-arrays of Size K and Average
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Sliding Window Fixed Size<br>
 [View on LeetCode](https://leetcode.com/problems/number-of-sub-arrays-of-size-k-and-average/)
 
 ---

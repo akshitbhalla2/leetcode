@@ -1,6 +1,7 @@
 # 15. 3Sum
 
 **Difficulty:** Medium<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/3sum/)
 
 ---

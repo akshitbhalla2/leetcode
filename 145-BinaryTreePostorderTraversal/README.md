@@ -1,6 +1,8 @@
 # 145. Binary Tree Postorder Traversal
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Advanced — Iterative DFS<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/binary-tree-postorder-traversal/)
 
 ---

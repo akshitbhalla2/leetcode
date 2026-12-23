@@ -1,6 +1,7 @@
 # 56. Merge Intervals
 
 **Difficulty:** Medium<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/merge-intervals/)
 
 ---

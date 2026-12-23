@@ -1,6 +1,8 @@
 # 704. Binary Search
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Basic — Search Array<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/binary-search/)
 
 ---

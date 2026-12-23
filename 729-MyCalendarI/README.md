@@ -1,6 +1,7 @@
 # 729. My Calendar I
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Segment Tree<br>
 [View on LeetCode](https://leetcode.com/problems/my-calendar-i/)
 
 ---

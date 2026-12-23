@@ -1,6 +1,8 @@
 # 1584. Min Cost to Connect All Points
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Prim's Algorithm<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/min-cost-to-connect-all-points/)
 
 ---

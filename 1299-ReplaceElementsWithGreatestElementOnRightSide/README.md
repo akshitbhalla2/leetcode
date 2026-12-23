@@ -1,6 +1,7 @@
 # 1299. Replace Elements with Greatest Element on Right Side
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Basic — Static Arrays<br>
 [View on LeetCode](https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/)
 
 ---

@@ -1,6 +1,8 @@
 # 518. Coin Change II
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Unbounded Knapsack<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/coin-change-ii/)
 
 ---

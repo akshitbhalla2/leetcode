@@ -1,6 +1,7 @@
 # 112. Path Sum
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Basic — Tree Maze<br>
 [View on LeetCode](https://leetcode.com/problems/path-sum/)
 
 ---

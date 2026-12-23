@@ -1,6 +1,8 @@
 # 125. Valid Palindrome
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Advanced — Two Pointers<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/valid-palindrome/)
 
 ---

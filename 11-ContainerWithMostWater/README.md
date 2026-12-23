@@ -1,6 +1,8 @@
 # 11. Container With Most Water
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Two Pointers<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/container-with-most-water/)
 
 ---

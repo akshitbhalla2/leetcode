@@ -1,6 +1,8 @@
 # 647. Palindromic Substrings
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Palindromes<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/palindromic-substrings/)
 
 ---

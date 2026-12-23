@@ -1,6 +1,7 @@
 # 79. Word Search
 
 **Difficulty:** Medium<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/word-search/)
 
 ---

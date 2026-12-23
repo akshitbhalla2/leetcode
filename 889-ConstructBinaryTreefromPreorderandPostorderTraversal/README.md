@@ -1,6 +1,7 @@
 # 889. Construct Binary Tree from Preorder and Postorder Traversal
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Basic — DFS<br>
 [View on LeetCode](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-postorder-traversal/)
 
 ---

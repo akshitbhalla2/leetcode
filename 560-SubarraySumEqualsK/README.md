@@ -1,6 +1,8 @@
 # 560. Subarray Sum Equals K
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Prefix Sums<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/subarray-sum-equals-k/)
 
 ---

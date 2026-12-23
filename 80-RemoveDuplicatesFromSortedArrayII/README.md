@@ -1,6 +1,7 @@
 # 80. Remove Duplicates from Sorted Array II
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Two Pointers<br>
 [View on LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/)
 
 ---

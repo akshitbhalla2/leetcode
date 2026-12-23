@@ -1,6 +1,7 @@
 # 73. Set Matrix Zeroes
 
 **Difficulty:** Medium<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/set-matrix-zeroes/)
 
 ---

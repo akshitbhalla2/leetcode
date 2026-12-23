@@ -1,6 +1,8 @@
 # 212. Word Search II
 
 **Difficulty:** Hard<br>
+**NeetCode course:** Advanced — Trie<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/word-search-ii/)
 
 ---

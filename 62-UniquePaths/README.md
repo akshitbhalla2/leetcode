@@ -1,6 +1,8 @@
 # 62. Unique Paths
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Basic — 2D DP<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/unique-paths/)
 
 ---

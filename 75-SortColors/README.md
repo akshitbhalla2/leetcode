@@ -1,6 +1,8 @@
 # 75. Sort Colors
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Basic — Bucket Sort<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/sort-colors/)
 
 ---

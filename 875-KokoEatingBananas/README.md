@@ -1,6 +1,8 @@
 # 875. Koko Eating Bananas
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Basic — Search Range<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/koko-eating-bananas/)
 
 ---

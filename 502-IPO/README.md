@@ -1,6 +1,8 @@
 # 502. IPO
 
 **Difficulty:** Hard<br>
+**NeetCode course:** Advanced — Two Heaps<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/ipo/)
 
 ---

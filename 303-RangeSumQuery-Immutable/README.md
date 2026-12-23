@@ -1,6 +1,7 @@
 # 303. Range Sum Query - Immutable
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Advanced — Prefix Sums<br>
 [View on LeetCode](https://leetcode.com/problems/range-sum-query-immutable/)
 
 ---

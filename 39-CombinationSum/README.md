@@ -1,6 +1,8 @@
 # 39. Combination Sum
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Basic — Tree Maze<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/combination-sum/)
 
 ---

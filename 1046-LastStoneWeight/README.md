@@ -1,6 +1,8 @@
 # 1046. Last Stone Weight
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Basic — Heapify<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/last-stone-weight/)
 
 ---

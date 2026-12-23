@@ -1,6 +1,8 @@
 # 1929. Concatenation of Array
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Basic — Dynamic Arrays<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/concatenation-of-array/)
 
 ---

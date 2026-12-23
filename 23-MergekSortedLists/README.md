@@ -1,6 +1,8 @@
 # 23. Merge k Sorted Lists
 
 **Difficulty:** Hard<br>
+**NeetCode course:** Basic — Merge Sort<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/merge-k-sorted-lists/)
 
 ---

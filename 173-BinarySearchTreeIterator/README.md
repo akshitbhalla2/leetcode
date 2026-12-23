@@ -1,6 +1,7 @@
 # 173. Binary Search Tree Iterator
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Iterative DFS<br>
 [View on LeetCode](https://leetcode.com/problems/binary-search-tree-iterator/)
 
 ---

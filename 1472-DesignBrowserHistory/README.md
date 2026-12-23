@@ -1,6 +1,7 @@
 # 1472. Design Browser History
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Basic — Doubly Linked Lists<br>
 [View on LeetCode](https://leetcode.com/problems/design-browser-history/)
 
 ---

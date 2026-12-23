@@ -1,6 +1,8 @@
 # 88. Merge Sorted Array
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Basic — Merge Sort<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/merge-sorted-array/)
 
 ---

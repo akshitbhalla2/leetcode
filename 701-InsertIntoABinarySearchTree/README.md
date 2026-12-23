@@ -1,6 +1,8 @@
 # 701. Insert into a Binary Search Tree
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Basic — BST Insert and Remove<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/insert-into-a-binary-search-tree/)
 
 ---

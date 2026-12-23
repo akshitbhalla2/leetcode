@@ -1,6 +1,8 @@
 # 94. Binary Tree Inorder Traversal
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Basic — DFS<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/binary-tree-inorder-traversal/)
 
 ---

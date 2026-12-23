@@ -1,6 +1,8 @@
 # 287. Find the Duplicate Number
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Fast and Slow Pointers<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/find-the-duplicate-number/)
 
 ---

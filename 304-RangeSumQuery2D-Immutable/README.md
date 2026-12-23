@@ -1,6 +1,8 @@
 # 304. Range Sum Query 2D - Immutable
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Prefix Sums<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/range-sum-query-2d-immutable/)
 
 ---

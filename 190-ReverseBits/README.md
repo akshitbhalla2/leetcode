@@ -1,6 +1,8 @@
 # 190. Reverse Bits
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Basic — Bit Operations<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/reverse-bits/)
 
 ---

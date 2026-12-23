@@ -1,6 +1,8 @@
 # 208. Implement Trie (Prefix Tree)
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Trie<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/implement-trie-prefix-tree/)
 
 ---

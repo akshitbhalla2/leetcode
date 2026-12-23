@@ -1,6 +1,8 @@
 # 105. Construct Binary Tree from Preorder and Inorder Traversal
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Basic — DFS<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/)
 
 ---

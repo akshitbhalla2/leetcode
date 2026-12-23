@@ -1,6 +1,8 @@
 # 90. Subsets II
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Subsets<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/subsets-ii/)
 
 ---

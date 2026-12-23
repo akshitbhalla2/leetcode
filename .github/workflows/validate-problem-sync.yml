@@ -6,11 +6,15 @@ on:
       - "**/*.py"
       - "**/*.sql"
       - "**/README.md"
+      - "tools/neetcode_problem_tags.json"
+      - ".github/workflows/validate-problem-sync.yml"
   pull_request:
     paths:
       - "**/*.py"
       - "**/*.sql"
       - "**/README.md"
+      - "tools/neetcode_problem_tags.json"
+      - ".github/workflows/validate-problem-sync.yml"
 
 jobs:
   validate:
@@ -26,3 +30,7 @@ jobs:
         env:
           BASE_SHA: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}
         run: python tools/validate_problem_sync.py --base "$BASE_SHA"
+      - name: Validate problem tags
+        run: python tools/sync_problem_tags.py --check
+      - name: Test problem tag synchronization
+        run: python -m unittest discover -s tools -p 'test_sync_problem_tags.py'

@@ -1,6 +1,8 @@
 # 110. Balanced Binary Tree
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Basic — DFS<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/balanced-binary-tree/)
 
 ---

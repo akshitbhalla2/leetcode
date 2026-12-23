@@ -1,6 +1,8 @@
 # 191. Number of 1 Bits
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Basic — Bit Operations<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/number-of-1-bits/)
 
 ---

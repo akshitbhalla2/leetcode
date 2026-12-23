@@ -1,6 +1,8 @@
 # 743. Network Delay Time
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Dijkstra's Algorithm<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/network-delay-time/)
 
 ---

@@ -1,6 +1,8 @@
 # 97. Interleaving String
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Longest Common Subsequence<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/interleaving-string/)
 
 ---

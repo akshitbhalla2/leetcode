@@ -1,6 +1,8 @@
 # 141. Linked List Cycle
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Advanced — Fast and Slow Pointers<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/linked-list-cycle/)
 
 ---

@@ -1,6 +1,7 @@
 # 278. First Bad Version
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Basic — Search Range<br>
 [View on LeetCode](https://leetcode.com/problems/first-bad-version/)
 
 ---

@@ -1,6 +1,8 @@
 # 1143. Longest Common Subsequence
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Basic — 2D DP<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/longest-common-subsequence/)
 
 ---

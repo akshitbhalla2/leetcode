@@ -1,6 +1,7 @@
 # 67. Add Binary
 
 **Difficulty:** Easy<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/add-binary/)
 
 ---

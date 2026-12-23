@@ -1,6 +1,8 @@
 # 494. Target Sum
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — 0/1 Knapsack<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/target-sum/)
 
 ---

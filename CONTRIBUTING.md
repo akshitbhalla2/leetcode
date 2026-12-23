@@ -14,6 +14,8 @@ Every problem `README.md` should use the same structure:
 # <number>. <problem title>
 
 **Difficulty:** <Easy|Medium|Hard><br>
+**NeetCode course:** <course and topic, if listed><br>
+**Problem sets:** <set names, if listed><br>
 [View on LeetCode](https://leetcode.com/problems/<problem-slug>/)
 
 ---
@@ -24,6 +26,17 @@ Every problem `README.md` should use the same structure:
 Each problem folder must have a root `README.md` with the matching numbered
 title and canonical LeetCode link. Use the official LeetCode page for the full
 statement rather than copying it into this repository.
+
+Course and problem-set memberships come from the supplied list snapshot in
+`tools/neetcode_problem_tags.json`. An absent tag means the problem is not listed in
+that snapshot; it does not establish membership in any other list. Add future
+sets to `problem_sets`, or update the course topics in `courses`, using
+LeetCode problem numbers. Run `python tools/sync_problem_tags.py` after
+updating the mapping or syncing new problems. It updates root problem READMEs
+without changing their problem descriptions. The command
+`python tools/sync_problem_tags.py --check` reports stale tags without
+modifying files and runs in GitHub Actions. The check does not update a
+README automatically; rerun the sync command after adding a problem.
 
 Run `python tools/validate_problem_sync.py` before syncing. The GitHub Actions
 check validates changed problem folders and rejects missing or mismatched

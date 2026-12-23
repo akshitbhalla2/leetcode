@@ -1,6 +1,7 @@
 # 474. Ones and Zeroes
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — 0/1 Knapsack<br>
 [View on LeetCode](https://leetcode.com/problems/ones-and-zeroes/)
 
 ---

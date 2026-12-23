@@ -1,6 +1,7 @@
 # 480. Sliding Window Median
 
 **Difficulty:** Hard<br>
+**NeetCode course:** Advanced — Two Heaps<br>
 [View on LeetCode](https://leetcode.com/problems/sliding-window-median/)
 
 ---

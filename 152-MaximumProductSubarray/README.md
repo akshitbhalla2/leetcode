@@ -1,6 +1,7 @@
 # 152. Maximum Product Subarray
 
 **Difficulty:** Medium<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/maximum-product-subarray/)
 
 ---

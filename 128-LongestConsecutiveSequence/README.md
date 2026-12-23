@@ -1,6 +1,8 @@
 # 128. Longest Consecutive Sequence
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Union-Find<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/longest-consecutive-sequence/)
 
 ---

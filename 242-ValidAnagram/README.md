@@ -1,6 +1,8 @@
 # 242. Valid Anagram
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Basic — Hash Usage<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/valid-anagram/)
 
 ---

@@ -1,6 +1,8 @@
 # 155. Min Stack
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Basic — Stacks<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/min-stack/)
 
 ---

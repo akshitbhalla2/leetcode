@@ -1,6 +1,7 @@
 # 33. Search in Rotated Sorted Array
 
 **Difficulty:** Medium<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/search-in-rotated-sorted-array/)
 
 ---

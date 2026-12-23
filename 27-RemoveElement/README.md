@@ -1,6 +1,8 @@
 # 27. Remove Element
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Basic — Static Arrays<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/remove-element/)
 
 ---

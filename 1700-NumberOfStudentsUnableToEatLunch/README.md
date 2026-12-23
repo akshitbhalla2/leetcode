@@ -1,6 +1,7 @@
 # 1700. Number of Students Unable to Eat Lunch
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Basic — Queues<br>
 [View on LeetCode](https://leetcode.com/problems/number-of-students-unable-to-eat-lunch/)
 
 ---

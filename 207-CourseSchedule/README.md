@@ -1,6 +1,8 @@
 # 207. Course Schedule
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Advanced — Topological Sort<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/course-schedule/)
 
 ---

@@ -1,6 +1,8 @@
 # 374. Guess Number Higher or Lower
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Basic — Search Range<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/guess-number-higher-or-lower/)
 
 ---

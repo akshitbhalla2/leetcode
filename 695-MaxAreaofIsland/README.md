@@ -1,6 +1,8 @@
 # 695. Max Area of Island
 
 **Difficulty:** Medium<br>
+**NeetCode course:** Basic — Matrix DFS<br>
+**Problem sets:** NeetCode 250<br>
 [View on LeetCode](https://leetcode.com/problems/max-area-of-island/)
 
 ---

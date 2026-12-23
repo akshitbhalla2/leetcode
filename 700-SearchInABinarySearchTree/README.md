@@ -1,6 +1,7 @@
 # 700. Search in a Binary Search Tree
 
 **Difficulty:** Easy<br>
+**NeetCode course:** Basic — Binary Search Tree<br>
 [View on LeetCode](https://leetcode.com/problems/search-in-a-binary-search-tree/)
 
 ---
