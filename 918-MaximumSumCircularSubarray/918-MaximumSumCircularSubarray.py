@@ -59,3 +59,8 @@ class Solution:
         #     return maximum
         # minimum = min(min_ending(i) for i in range(len(nums)))
         # return max(maximum, sum(nums) - minimum)
+
+        # Approach 3: Segment tree storing sums and maximum/minimum prefixes,
+        # suffixes, and subarrays. Useful when point updates are added.
+        # Time: O(n) build; O(1) full-array query; O(log n) per point update
+        # Space: O(n)

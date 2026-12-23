@@ -6,12 +6,13 @@ class ListNode:
 
 class MyLinkedList:
 
-    # Approach 1: Singly linked list with head, tail, and tracked size
+    # Approach 1: Singly linked list with dummy head, tail, and tracked size
     # Time: get/addAtIndex/deleteAtIndex O(n); addAtHead/addAtTail O(1)
     # Space: O(n)
     def __init__(self):
-        self.head = None
-        self.tail = None
+        self.dummy = ListNode(0)
+        # An empty list has its tail at the dummy head.
+        self.tail = self.dummy
         self.size = 0
 
 
@@ -19,7 +20,7 @@ class MyLinkedList:
         if (index < 0) or (index >= self.size):
             return -1
 
-        cur = self.head
+        cur = self.dummy.next
         for _ in range(index):
             cur = cur.next
 
@@ -38,27 +39,17 @@ class MyLinkedList:
         if (index < 0) or (index > self.size):
             return
 
-        node = ListNode(val)
-
-        if index == 0:
-            node.next = self.head
-            self.head = node
-            if self.tail is None:
-                self.tail = node
-
-        elif index == self.size:
-            if self.tail is None:
-                self.head = node
-            else:
-                self.tail.next = node
-            self.tail = node
-
+        if index == self.size:
+            previous = self.tail
         else:
-            cur = self.head
-            for _ in range(index-1):
-                cur = cur.next
-            node.next = cur.next
-            cur.next = node
+            previous = self.dummy
+            for _ in range(index):
+                previous = previous.next
+
+        node = ListNode(val, previous.next)
+        previous.next = node
+        if index == self.size:
+            self.tail = node
 
         self.size += 1
 
@@ -68,23 +59,14 @@ class MyLinkedList:
         if (index < 0) or (index >= self.size):
             return
 
-        if index == 0:
-            self.head = self.head.next
-            if self.head is None:
-                self.tail = None
+        previous = self.dummy
+        for _ in range(index):
+            previous = previous.next
 
-        elif index == self.size - 1:
-            cur = self.head
-            for _ in range(index - 1):
-                cur = cur.next
-            cur.next = None
-            self.tail = cur
-
-        else:
-            cur = self.head
-            for _ in range(index - 1):
-                cur = cur.next
-            cur.next = cur.next.next
+        node = previous.next
+        previous.next = node.next
+        if node is self.tail:
+            self.tail = previous
 
         self.size -= 1
 

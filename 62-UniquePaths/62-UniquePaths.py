@@ -41,3 +41,7 @@ class Solution:
         #     paths = paths * (total_moves - k + i) // i
         #
         # return paths
+
+        # # One-line equivalent to Approach 3:
+        # from math import comb
+        # return comb(m + n - 2, m - 1)

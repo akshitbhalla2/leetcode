@@ -12,3 +12,8 @@ class Solution:
             seen.add(num)
 
         return False
+
+        # # Approach 2: Compare lengths after deduplication
+        # # Time: O(n) average
+        # # Space: O(n)
+        # return len(nums) != len(set(nums))

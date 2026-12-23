@@ -10,18 +10,10 @@ class Solution:
         # Approach 1: Iterative pointer reversal
         # Time: O(n)
         # Space: O(1)
-        if not head:
-            return
-
-        prv = None
-        cur = head
-        nxt = cur.next
-
-        while nxt:
-            cur.next = prv
-            prv = cur
-            cur = nxt
+        prv, cur = None, head
+        while cur:
             nxt = cur.next
+            cur.next = prv
+            prv, cur = cur, nxt
 
-        cur.next = prv
-        return cur
+        return prv

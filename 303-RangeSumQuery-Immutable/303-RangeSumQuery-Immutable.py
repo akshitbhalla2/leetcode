@@ -5,18 +5,25 @@ class NumArray:
     # Time: __init__ O(n); sumRange O(1)
     # Space: O(n)
     def __init__(self, nums: list[int]):
-        self.nums = []
-        total = 0
-
+        self.prefix = [0]
         for num in nums:
-            total += num
-            self.nums.append(total)
+            self.prefix.append(self.prefix[-1] + num)
 
     def sumRange(self, left: int, right: int) -> int:
-        if left == 0:
-            return self.nums[right]
+        return self.prefix[right + 1] - self.prefix[left]
 
-        return self.nums[right] - self.nums[left - 1]
+    # Approach 2: Segment tree
+    # Time: __init__ O(n); sumRange O(log n)
+    # Space: O(n)
+    # A segment tree also supports point updates in O(log n).
+
+    # Approach 3: Fenwick tree
+    # Time: __init__ O(n) with linear construction; sumRange O(log n)
+    # Space: O(n); point updates take O(log n).
+
+    # Approach 4: AVL tree augmented with subtree sums
+    # Time: __init__ O(n) when built balanced from indices; sumRange O(log n)
+    # Space: O(n); point updates take O(log n).
 
 
 # Your NumArray object will be instantiated and called as such:

@@ -19,3 +19,12 @@ class Solution:
         return result
 
         # 2 Heaps + Lazy Deletion and Treap are other approaches
+
+        # Approach 2: AVL tree augmented with subtree sizes and duplicate counts
+        # Time: O(n log(k + 1))
+        # Space: O(k) auxiliary, plus O(n - k + 1) for the output
+
+        # Approach 3: Fenwick tree of frequencies over compressed values
+        # Select median ranks by binary lifting.
+        # Time: O(n log(n + 1)), including coordinate compression
+        # Space: O(n) auxiliary, plus O(n - k + 1) for the output

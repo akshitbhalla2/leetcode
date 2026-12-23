@@ -129,3 +129,8 @@ class Solution:
         #     return memo[i]
 
         # return max(dfs(i) for i in range(len(nums)))
+
+        # Approach 6: Segment tree storing sums and maximum prefixes, suffixes,
+        # and subarrays. Useful when point updates or range queries are added.
+        # Time: O(n) build; O(log n) per point update or subarray query
+        # Space: O(n)

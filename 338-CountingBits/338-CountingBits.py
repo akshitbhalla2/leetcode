@@ -34,6 +34,7 @@ class Solution:
                 sub = i
 
             dp[i] = dp[i - sub] + 1
+            # Alternatively: dp[i] = dp[i >> 1] + (i & 1)
 
         return dp
 

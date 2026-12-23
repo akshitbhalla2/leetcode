@@ -7,18 +7,9 @@ class Solution:
         stack = []
         pairs = {"}":"{", ")": "(", "]": "["}
         for b in s:
-            if b == "{" or b == "(" or b == "[":
+            if b not in pairs:
                 stack.append(b)
-            else:
-                if stack:
-                    if stack[-1] == pairs[b]:
-                        stack.pop()
-                    else:
-                        return False
-                else:
-                    return False
+            elif not stack or stack.pop() != pairs[b]:
+                return False
 
-        if stack:
-            return False
-
-        return True
+        return not stack

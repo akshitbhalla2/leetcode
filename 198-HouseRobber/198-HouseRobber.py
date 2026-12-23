@@ -5,19 +5,11 @@ class Solution:
         # Approach 1: Tabulation (space optimized)
         # Time: O(n)
         # Space: O(1)
-        if len(nums) == 1:
-            return nums[0]
+        previous = current = 0
+        for amount in nums:
+            previous, current = current, max(current, previous + amount)
 
-        if len(nums) == 2:
-            return max(nums[0], nums[1])
-
-        prv = nums[0]
-        cur = max(nums[0], nums[1])
-
-        for i in range(2, len(nums)):
-            prv, cur = cur, max(cur, nums[i] + prv)
-
-        return cur
+        return current
 
         # # Approach 2: Memoization
         # # Time: O(n)

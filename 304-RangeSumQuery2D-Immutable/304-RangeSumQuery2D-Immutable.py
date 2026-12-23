@@ -26,6 +26,15 @@ class NumMatrix:
             + self.prefix[row1][col1]
         )
 
+    # Approach 2: 2D segment tree
+    # Time: build O(rows * cols); query and point update O(log(rows + 1) * log(cols + 1))
+    # Space: O(rows * cols)
+
+    # Approach 3: 2D Fenwick tree
+    # Time: build O(rows * cols) with linear construction;
+    # query and point update O(log(rows + 1) * log(cols + 1))
+    # Space: O(rows * cols)
+
 # Your NumMatrix object will be instantiated and called as such:
 # obj = NumMatrix(matrix)
 # param_1 = obj.sumRegion(row1,col1,row2,col2)

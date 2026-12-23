@@ -5,14 +5,10 @@ class Solution:
         # Approach 1: Two pointers
         # Time: O(n)
         # Space: O(1)
-        if len(nums) <= 1:
-            return len(nums)
+        k = 0
+        for num in nums:
+            if k < 2 or num != nums[k - 2]:
+                nums[k] = num
+                k += 1
 
-        left = 1
-
-        for right in range(2, len(nums)):
-            if nums[left - 1] != nums[right]:
-                left += 1
-                nums[left] = nums[right]
-
-        return left + 1
+        return k

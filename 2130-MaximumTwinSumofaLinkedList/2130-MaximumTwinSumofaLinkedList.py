@@ -17,19 +17,15 @@ class Solution:
             fast = fast.next.next
 
         # Reverse second half
-        prv = None
-        nxt = slow.next
-        while nxt:
-            slow.next = prv
-            prv = slow
-            slow = nxt
-            nxt = slow.next
-
-        slow.next = prv
+        prv, cur = None, slow
+        while cur:
+            nxt = cur.next
+            cur.next = prv
+            prv, cur = cur, nxt
 
         # Sum twins
         maximum = 0
-        left, right = head, slow
+        left, right = head, prv
         while right:
             maximum = max(maximum, left.val + right.val)
             left = left.next

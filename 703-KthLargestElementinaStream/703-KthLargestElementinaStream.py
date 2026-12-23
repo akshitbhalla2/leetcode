@@ -20,6 +20,15 @@ class KthLargest:
             heapq.heappop(self.heap)
         return self.heap[0]
 
+    # Approach 2: AVL tree augmented with subtree sizes and duplicate counts
+    # Time: __init__ O(m log(m + 1)); add O(log(n + 1))
+    # Space: O(n), where m is the initial count and n is the count so far.
+
+    # Approach 3: Fenwick tree of frequencies over the bounded value range
+    # Select the kth largest rank by binary lifting.
+    # Time: __init__ O(m + U) with linear construction; add O(log U)
+    # Space: O(U), where U is the size of the value range.
+
 # Your KthLargest object will be instantiated and called as such:
 # obj = KthLargest(k, nums)
 # param_1 = obj.add(val)

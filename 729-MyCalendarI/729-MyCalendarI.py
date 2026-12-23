@@ -37,7 +37,15 @@ class MyCalendar:
         self.bookings.insert(i, (startTime, endTime))
         return True
 
-        # Better time complexity: AVL Tree, Segment Tree, and Interval Tree
+    # Approach 2: AVL tree ordered by start time; check predecessor and successor
+    # Time: O(log(n + 1)) per booking; Space: O(n)
+
+    # Approach 3: Balanced interval tree with subtree maximum endpoints
+    # Time: O(log(n + 1)) per booking; Space: O(n)
+
+    # Approach 4: Sparse segment tree over integer time coordinates
+    # Time: O(log U) per booking; Space: O(q log U)
+    # U is the coordinate range size and q is the number of booking calls.
 
 
 # Your MyCalendar object will be instantiated and called as such:

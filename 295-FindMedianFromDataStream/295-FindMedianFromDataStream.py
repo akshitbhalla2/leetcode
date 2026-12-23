@@ -22,6 +22,14 @@ class MedianFinder:
             return -self.heap_left[0]
         return (-self.heap_left[0] + self.heap_right[0]) / 2
 
+    # Approach 2: AVL tree augmented with subtree sizes and duplicate counts
+    # Time: addNum and findMedian O(log(n + 1)); Space: O(n)
+    # n is the number of values added.
+
+    # Approach 3: Fenwick tree of value frequencies, selecting ranks by binary lifting
+    # Time: initialization O(U); addNum and findMedian O(log U)
+    # Space: O(U), where U is the size of the bounded value range.
+
 
 # Your MedianFinder object will be instantiated and called as such:
 # obj = MedianFinder()
