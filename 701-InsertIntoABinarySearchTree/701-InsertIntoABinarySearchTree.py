@@ -7,6 +7,9 @@
 #         self.right = right
 class Solution:
     def insertIntoBST(self, root: TreeNode | None, val: int) -> TreeNode | None:
+        # Recursive approach:
+        # Time: O(h)
+        # Space: O(h) for the recursion stack
         if not root:
             return TreeNode(val)
 
@@ -16,3 +19,26 @@ class Solution:
             root.right = self.insertIntoBST(root.right, val)
 
         return root
+
+        # Iterative approach:
+        # Time: O(h)
+        # Space: O(1) auxiliary
+        # def insertIntoBST(self, root: TreeNode | None, val: int) -> TreeNode | None:
+        #     if not root:
+        #         return TreeNode(val)
+        #
+        #     node = root
+        #     while True:
+        #         if val < node.val:
+        #             if not node.left:
+        #                 node.left = TreeNode(val)
+        #                 break
+        #             node = node.left
+        #         elif val > node.val:
+        #             if not node.right:
+        #                 node.right = TreeNode(val)
+        #                 break
+        #             node = node.right
+        #         else:
+        #             break
+        #     return root

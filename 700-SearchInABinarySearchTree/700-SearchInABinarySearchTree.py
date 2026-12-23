@@ -8,6 +8,9 @@
 class Solution:
     def searchBST(self, root: Optional[TreeNode], val: int) -> Optional[TreeNode]:
 
+        # Recursive approach:
+        # Time: O(h)
+        # Space: O(h) for the recursion stack
         if not root:
             return None
 
@@ -22,4 +25,11 @@ class Solution:
 
         return None
 
-        
+        # Iterative approach:
+        # Time: O(h)
+        # Space: O(1) auxiliary
+        # def searchBST(self, root: Optional[TreeNode], val: int) -> Optional[TreeNode]:
+        #     node = root
+        #     while node and node.val != val:
+        #         node = node.left if val < node.val else node.right
+        #     return node

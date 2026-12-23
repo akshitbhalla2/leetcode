@@ -8,6 +8,9 @@
 class Solution:
     def deleteNode(self, root: TreeNode | None, key: int) -> TreeNode | None:
 
+        # Recursive approach:
+        # Time: O(h)
+        # Space: O(h) for the recursion stack
         if not root:
             return None
 
@@ -37,4 +40,35 @@ class Solution:
 
         return root
 
-            
+        # Iterative approach:
+        # Time: O(h)
+        # Space: O(1) auxiliary
+        # def deleteNode(self, root: TreeNode | None, key: int) -> TreeNode | None:
+        #     parent = None
+        #     node = root
+        #
+        #     while node and node.val != key:
+        #         parent = node
+        #         node = node.left if key < node.val else node.right
+        #
+        #     if not node:
+        #         return root
+        #
+        #     if node.left and node.right:
+        #         successor_parent = node
+        #         successor = node.right
+        #         while successor.left:
+        #             successor_parent = successor
+        #             successor = successor.left
+        #         node.val = successor.val
+        #         parent = successor_parent
+        #         node = successor
+        #
+        #     child = node.left or node.right
+        #     if not parent:
+        #         return child
+        #     if parent.left is node:
+        #         parent.left = child
+        #     else:
+        #         parent.right = child
+        #     return root
