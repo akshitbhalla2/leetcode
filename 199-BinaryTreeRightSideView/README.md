@@ -12,12 +12,16 @@ from top to bottom.
 
 **Example 1:**
 
+![Binary tree and its right-side view](https://assets.leetcode.com/uploads/2024/11/24/tmpd5jn43fs-1.png)
+
 ```
 Input: root = [1,2,3,null,5,null,4]
 Output: [1,3,4]
 ```
 
 **Example 2:**
+
+![Binary tree with four nodes visible from the right](https://assets.leetcode.com/uploads/2024/11/24/tmpkpe40xeh-1.png)
 
 ```
 Input: root = [1,2,3,4,null,null,null,5]

@@ -11,6 +11,8 @@ Return the values of a binary tree grouped by depth, from left to right.
 
 **Example 1:**
 
+![Binary tree with root 3, children 9 and 20, and grandchildren 15 and 7](https://assets.leetcode.com/uploads/2021/02/19/tree1.jpg)
+
 ```
 Input: root = [3,9,20,null,null,15,7]
 Output: [[3],[9,20],[15,7]]

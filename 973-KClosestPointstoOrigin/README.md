@@ -19,6 +19,8 @@ except for the order.
 
 **Example 1:**
 
+![Two points on a coordinate plane and their distances from the origin](https://assets.leetcode.com/uploads/2021/03/03/closestplane1.jpg)
+
 ```
 Input: points = [[1,3],[-2,2]], k = 1
 Output: [[-2,2]]

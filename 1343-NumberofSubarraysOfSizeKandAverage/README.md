@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium<br>
 **NeetCode course:** Advanced — Sliding Window Fixed Size<br>
-[View on LeetCode](https://leetcode.com/problems/number-of-sub-arrays-of-size-k-and-average/)
+[View on LeetCode](https://leetcode.com/problems/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/)
 
 ---
 

@@ -18,6 +18,8 @@ Implement the `NumMatrix` class:
 
 **Example:**
 
+![A matrix with the queried rectangle highlighted](https://assets.leetcode.com/uploads/2021/03/14/sum-grid.jpg)
+
 ```
 Input:
 ["NumMatrix", "sumRegion", "sumRegion", "sumRegion"]

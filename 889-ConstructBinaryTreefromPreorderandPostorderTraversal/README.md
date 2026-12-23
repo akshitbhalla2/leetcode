@@ -11,6 +11,8 @@ than one tree fits the traversals, any valid tree may be returned.
 
 **Example 1:**
 
+![Binary tree reconstructed from preorder and postorder traversals](https://assets.leetcode.com/uploads/2021/07/24/lc-prepost.jpg)
+
 ```
 Input: preorder = [1,2,4,5,3,6,7], postorder = [4,5,2,6,7,3,1]
 Output: [1,2,3,4,5,6,7]

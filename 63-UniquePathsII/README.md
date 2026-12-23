@@ -13,12 +13,16 @@ open. Return the number of paths that avoid all obstacles.
 
 **Example 1:**
 
+![A 3-by-3 grid with an obstacle in the center](https://assets.leetcode.com/uploads/2020/11/04/robot1.jpg)
+
 ```
 Input: obstacleGrid = [[0,0,0],[0,1,0],[0,0,0]]
 Output: 2
 ```
 
 **Example 2:**
+
+![A 2-by-2 grid with an obstacle in the upper-right cell](https://assets.leetcode.com/uploads/2020/11/04/robot2.jpg)
 
 ```
 Input: obstacleGrid = [[0,1],[0,0]]

@@ -13,12 +13,16 @@ no path exists.
 
 **Example 1:**
 
+![A shortest path through a 2-by-2 binary grid](https://assets.leetcode.com/uploads/2021/02/18/example1_1.png)
+
 ```
 Input: grid = [[0,1],[1,0]]
 Output: 2
 ```
 
 **Example 2:**
+
+![A shortest path through a 3-by-3 binary grid](https://assets.leetcode.com/uploads/2021/02/18/example2_1.png)
 
 ```
 Input: grid = [[0,0,0],[1,1,0],[1,1,0]]

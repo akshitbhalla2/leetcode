@@ -17,6 +17,8 @@ You may assume `next()` is called only when a next value exists.
 
 **Example:**
 
+![Binary search tree with root 7](https://assets.leetcode.com/uploads/2018/12/25/bst-tree.png)
+
 ```
 Input: ["BSTIterator", "next", "next", "hasNext", "next", "hasNext",
         "next", "hasNext", "next", "hasNext"]

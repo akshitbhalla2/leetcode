@@ -21,6 +21,8 @@ Output: [4,2,7,1,3,5]
 Explanation: Another accepted tree is:
 ```
 
+![An alternative valid binary search tree after insertion](https://assets.leetcode.com/uploads/2020/10/05/bst.jpg)
+
 **Example 2:**
 
 ```

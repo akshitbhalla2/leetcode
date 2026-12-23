@@ -14,6 +14,8 @@ remain, or `-1` if some can never rot.
 
 **Example 1:**
 
+![The spread of rot through a grid of oranges](https://assets.leetcode.com/uploads/2019/02/16/oranges.png)
+
 ```
 Input: grid = [[2,1,1],[1,1,0],[0,1,1]]
 Output: 4

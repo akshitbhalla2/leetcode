@@ -26,6 +26,8 @@ One valid answer is [5,4,6,2,null,null,7], shown in the above BST.
 Please notice that another valid answer is [5,2,6,null,4,null,7] and it's also accepted.
 ```
 
+![An alternative valid binary search tree after deletion](https://assets.leetcode.com/uploads/2020/09/04/del_node_supp.jpg)
+
 **Example 2:**
 
 ```

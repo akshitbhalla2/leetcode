@@ -11,12 +11,20 @@ An undirected graph began as a tree and then one additional edge was added.
 Return the edge that can be removed to make the graph a tree. If multiple
 edges qualify, return the one that appears last in the input.
 
-**Examples:**
+**Example 1:**
+
+![A three-node graph with a redundant edge](https://assets.leetcode.com/uploads/2021/05/02/reduntant1-1-graph.jpg)
 
 ```
 Input: edges = [[1,2],[1,3],[2,3]]
 Output: [2,3]
+```
 
+**Example 2:**
+
+![A five-node graph with a redundant edge](https://assets.leetcode.com/uploads/2021/05/02/reduntant1-2-graph.jpg)
+
+```
 Input: edges = [[1,2],[2,3],[3,4],[1,4],[1,5]]
 Output: [1,4]
 ```

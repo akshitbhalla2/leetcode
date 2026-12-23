@@ -11,6 +11,8 @@ connected pixels with its original color. Return the updated image.
 
 **Example 1:**
 
+![The image before and after flood fill](https://assets.leetcode.com/uploads/2021/06/01/flood1-grid.jpg)
+
 ```
 Input: image = [[1,1,1],[1,1,0],[1,0,1]], sr = 1, sc = 1, color = 2
 Output: [[2,2,2],[2,2,0],[2,0,1]]
