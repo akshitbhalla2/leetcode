@@ -39,8 +39,8 @@ class Solution:
 
         # # Approach 2: Memoization
         # # Time: O(n)
-        # # Space: O(n) for the memo tables and recursion stack
-        # # Recursion depth can exceed Python's limit for large inputs.
+        # # Space: O(n) for the memo tables; O(1) recursion stack
+        # # Indices are evaluated in order, so recursion reaches at most one earlier index.
         # max_memo = {0: nums[0]}
         # min_memo = {0: nums[0]}
 

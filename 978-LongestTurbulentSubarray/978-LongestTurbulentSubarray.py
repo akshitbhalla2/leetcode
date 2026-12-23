@@ -4,8 +4,8 @@ class Solution:
 
         # # Approach 1: Memoization
         # # Time: O(n)
-        # # Space: O(n) for the memo and recursion stack
-        # # Note: recursion depth can reach n and exceed Python's recursion limit.
+        # # Space: O(n) for the memo; O(1) recursion stack
+        # # Indices are evaluated in order, so recursion reaches at most one earlier index.
         # memo = {}
         #
         # def dfs(i, direction):

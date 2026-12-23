@@ -40,11 +40,11 @@ class Solution:
 
         # return dfs(0)
 
-        # Approach 2: Tabulation (space optimized)
-        dp = [0] * (len(days) + 1)
-
+        # Approach 2: Tabulation
         # Time: O(n log n)
         # Space: O(n)
+        dp = [0] * (len(days) + 1)
+
         for i in range(len(days) - 1, -1, -1):
             dp[i] = float('inf')
 

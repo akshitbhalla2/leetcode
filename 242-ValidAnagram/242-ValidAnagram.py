@@ -3,8 +3,9 @@ class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
 
         # Approach 1: Character-frequency map
-        # Time: O(n + m)
-        # Space: O(n + m)
+        # Time: O(n + m) average
+        # Space: O(d), where d is the number of distinct characters in s and t;
+        # O(1) for lowercase English letters (at most 26).
         if len(s) != len(t):
             return False
 

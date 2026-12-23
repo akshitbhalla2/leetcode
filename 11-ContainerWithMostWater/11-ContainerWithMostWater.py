@@ -2,6 +2,9 @@
 class Solution:
     def maxArea(self, height: List[int]) -> int:
 
+        # Approach 1: Two pointers
+        # Time: O(n)
+        # Space: O(1)
         size = len(height)
 
         max_area = 0

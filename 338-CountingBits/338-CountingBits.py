@@ -39,7 +39,8 @@ class Solution:
 
         # # Approach 4: Memoization
         # # Time: O(n)
-        # # Space: O(n) for the memo and output, plus O(log n) recursion stack
+        # # Space: O(n) for the memo and output; O(1) recursion stack
+        # # Numbers are evaluated in order, so num >> 1 is already memoized.
         # memo = {0: 0}
 
         # def dfs(num):

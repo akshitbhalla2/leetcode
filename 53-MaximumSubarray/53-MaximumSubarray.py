@@ -117,8 +117,8 @@ class Solution:
 
         # # Approach 5: Memoization
         # # Time: O(n)
-        # # Space: O(n) for the memo and recursion stack
-        # # Recursion depth can exceed Python's limit for large inputs.
+        # # Space: O(n) for the memo; O(1) recursion stack
+        # # Indices are evaluated in order, so recursion reaches at most one earlier index.
         # memo = {}
 
         # def dfs(i):
