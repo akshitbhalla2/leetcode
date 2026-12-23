@@ -2,22 +2,13 @@
 class Solution:
     def climbStairs(self, n: int) -> int:
 
-        # Tabulation (bottom-up DP):
-        if n == 1:
-            return 1
+        # Tabulation (space optimized): O(n) time, O(1) space
+        prev, curr = 1, 1
+        for _ in range(n - 1):
+            prev, curr = curr, prev + curr
+        return curr
 
-        if n == 2:
-            return 2
-
-        nums = [0] * n
-        nums[0] = 1
-        nums[1] = 2
-        for i in range(2, n):
-            nums[i] = nums[i-1] + nums[i-2]
-
-        return nums[-1]
-
-        # Memoization alternative (top-down DP):
+        # Memoization:
         # memo = {}
 
         # def dfs(step):

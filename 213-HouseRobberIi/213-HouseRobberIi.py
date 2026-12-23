@@ -7,31 +7,28 @@ class Solution:
         if size == 1:
             return nums[0]
 
-        def rob(nums):
-            
-            size = len(nums)
+        # # Memoization: O(n) time and space
+        # def rob_linear(start, end):
+        #     memo = {}
+        #
+        #     def dfs(i):
+        #         if i >= end:
+        #             return 0
+        #         if i not in memo:
+        #             memo[i] = max(dfs(i + 1), nums[i] + dfs(i + 2))
+        #         return memo[i]
+        #
+        #     return dfs(start)
+        #
+        # return max(rob_linear(0, size - 1), rob_linear(1, size))
 
-            if size == 1:
-                return nums[0]
+        # Tabulation (space optimized): O(n) time, O(1) space
+        def rob_linear(start, end):
+            two_back = one_back = 0
 
-            if size == 2:
-                return max(nums)
+            for i in range(start, end):
+                two_back, one_back = one_back, max(one_back, two_back + nums[i])
 
-            if size == 3:
-                return max(nums[0] + nums[2], nums[1])
-            
-            dp = [0] * size
-            
-            for i in range(2):
-                dp[i] = nums[i]
-                    
-            dp[2] = dp[0] + nums[2]
-            
-            for i in range(3, size):
-                dp[i] = max(dp[i-2], dp[i-3]) + nums[i]
-                
-            return max(dp)
+            return one_back
 
-        return max(rob(nums[:-1]), rob(nums[1:]))
-
-        
+        return max(rob_linear(0, size - 1), rob_linear(1, size))

@@ -2,19 +2,17 @@
 class Solution:
     def uniquePaths(self, m: int, n: int) -> int:
 
-        # Tabulation (2D DP):
-        grid = [[0 for c in range(n)] for r in range(m)]
+        # Tabulation (space optimized): O(mn) time, O(min(m, n)) space
+        rows, cols = max(m, n), min(m, n)
+        dp = [1] * cols
 
-        for r in range(m):
-            for c in range(n):
-                if (r == 0) or (c == 0):
-                    grid[r][c] = 1
-                else:
-                    grid[r][c] = grid[r - 1][c] + grid[r][c - 1]
+        for r in range(1, rows):
+            for c in range(1, cols):
+                dp[c] += dp[c - 1]
 
-        return grid[m - 1][n - 1]
+        return dp[-1]
 
-        # Memoization alternative (top-down DP):
+        # Memoization:
         # memo = {}
 
         # def dfs(r, c):

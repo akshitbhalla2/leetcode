@@ -3,33 +3,24 @@
 class Solution:
     def uniquePathsWithObstacles(self, obstacleGrid: list[list[int]]) -> int:
 
+        # Tabulation (space optimized): O(rows * cols) time, O(min(rows, cols)) space
         rows, cols = len(obstacleGrid), len(obstacleGrid[0])
 
-        # Tabulation (2D DP):
-        grid = [[0 for c in range(cols)] for r in range(rows)]
+        lines = obstacleGrid if cols <= rows else zip(*obstacleGrid)
 
-        rflag = 1
-        for c in range(cols):
-            if obstacleGrid[0][c] == 1:
-                rflag = 0
-            grid[0][c] = rflag
+        dp = [0] * min(rows, cols)
+        dp[0] = 1
 
-        cflag = 1
-        for r in range(rows):
-            if obstacleGrid[r][0] == 1:
-                cflag = 0
-            grid[r][0] = cflag
+        for line in lines:
+            for i, blocked in enumerate(line):
+                if blocked:
+                    dp[i] = 0
+                elif i > 0:
+                    dp[i] += dp[i - 1]
 
-        for r in range(1, rows):
-            for c in range(1, cols):
-                if obstacleGrid[r][c] == 1:
-                    grid[r][c] = 0
-                else:
-                    grid[r][c] = grid[r][c - 1] + grid[r - 1][c]
+        return dp[-1]
 
-        return grid[rows - 1][cols - 1]
-
-        # Memoization alternative (top-down DP):
+        # Memoization:
         # rows, cols = len(obstacleGrid), len(obstacleGrid[0])
         # memo = {}
 
