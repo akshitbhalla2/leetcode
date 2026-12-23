@@ -1,38 +1,34 @@
-# Last updated: 4/19/2026, 11:23:24 PM
+# Last updated: 12/22/2026, 3:59:44 PM
+from collections import defaultdict, deque
+
+
 class Solution:
-    def canFinish(self, numCourses: int, prerequisites: List[List[int]]) -> bool:
-        
-        graph = {i: [] for i in range(numCourses)}
+    def canFinish(self, numCourses: int, prerequisites: list[list[int]]) -> bool:
 
-        for c, p in prerequisites:
-            graph[p].append(c)
+        def topologicalSort(n, edges):
+            # BFS - Kahn's Algorithm
 
-        visited = set()
-        stack = set()
+            graph = defaultdict(list)
+            indegree = {i: 0 for i in range(n)}
 
-        # Cycle detection
-        def explore(node):
+            for u, v in edges:
+                graph[u].append(v)
+                indegree[v] += 1
 
-            if node in stack:
-                return False
+            queue = deque(u for u in indegree if indegree[u] == 0)
+            order = []
 
-            if node in visited:
-                return True
+            while queue:
+                u = queue.popleft()
+                order.append(u)
 
-            stack.add(node)
+                for v in graph[u]:
+                    indegree[v] -= 1
 
-            for neighbor in graph[node]:
-                if not explore(neighbor):
-                    return False
+                    if indegree[v] == 0:
+                        queue.append(v)
 
-            stack.remove(node)
-            visited.add(node)
+            return order if len(order) == n else []
 
-            return True
-
-        for i in range(numCourses):
-            # If cycle does not exist then courses can be completed
-            if not explore(i):
-                return False
-        
-        return True
+        edges = [(b, a) for a, b in prerequisites]
+        return len(topologicalSort(numCourses, edges)) == numCourses
