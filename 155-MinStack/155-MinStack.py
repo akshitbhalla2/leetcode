@@ -1,4 +1,4 @@
-# Last updated: 11/15/2026, 7:55:03 PM
+# Last updated: 12/31/2026, 1:53:23 AM
 class MinStack:
 
     # Approach 1: Store the current minimum with every value
@@ -6,15 +6,13 @@ class MinStack:
     # Space: O(n)
     def __init__(self):
         self.stack = []
-        self.min_ = float("inf")
 
     def push(self, value: int) -> None:
-        self.min_ = min(self.min_, value)
-        self.stack.append((value, self.min_))
+        minimum = value if not self.stack else min(value, self.getMin())
+        self.stack.append((value, minimum))
 
     def pop(self) -> None:
         self.stack.pop()
-        self.min_ = self.stack[-1][1] if self.stack else float("inf")
 
     def top(self) -> int:
         return self.stack[-1][0]

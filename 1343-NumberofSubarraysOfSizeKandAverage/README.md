@@ -1,4 +1,4 @@
-# 1343. Number of Sub-arrays of Size K and Average
+# 1343. Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold
 
 **Difficulty:** Medium<br>
 **NeetCode course:** Advanced — Sliding Window Fixed Size<br>

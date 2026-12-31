@@ -24,7 +24,8 @@ Every problem `README.md` should use the same structure:
 ```
 
 Each problem folder must have a root `README.md` with the matching numbered
-title and canonical LeetCode link. Use the official LeetCode page for the full
+title and canonical LeetCode link. An existing shortened folder title may be a
+prefix of the full README title. Use the official LeetCode page for the full
 statement rather than copying it into this repository.
 
 Course and problem-set memberships come from the supplied list snapshot in

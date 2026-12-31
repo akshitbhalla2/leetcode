@@ -56,7 +56,7 @@ def validate_readme(readme, problem_id, folder_title=None):
         heading_id, heading_title = heading.groups()
         if heading_id != problem_id:
             errors.append(f"{label}: heading uses problem {heading_id}, expected {problem_id}")
-        if folder_title and normalized(heading_title) != normalized(folder_title):
+        if folder_title and not normalized(heading_title).startswith(normalized(folder_title)):
             errors.append(f"{label}: title does not match the problem folder")
 
     problem_url = PROBLEM_URL.search(content)
