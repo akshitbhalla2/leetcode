@@ -22,8 +22,8 @@ class Solution:
         # # A skewed BST can make recursion depth O(n) and exceed Python's recursion limit.
         # if not root:
         #     return None
-        # if root.val == val:
-        #     return root
-        # if root.val < val:
+        # if val < root.val:
+        #     return self.searchBST(root.left, val)
+        # if val > root.val:
         #     return self.searchBST(root.right, val)
-        # return self.searchBST(root.left, val)
+        # return root

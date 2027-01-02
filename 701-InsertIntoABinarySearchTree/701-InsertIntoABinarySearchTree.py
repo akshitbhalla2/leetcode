@@ -39,6 +39,4 @@ class Solution:
         #             node.right = TreeNode(val)
         #             break
         #         node = node.right
-        #     else:
-        #         break
         # return root

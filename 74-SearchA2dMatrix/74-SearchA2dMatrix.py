@@ -19,7 +19,7 @@ class Solution:
 
             if matrix[i][j] == target:
                 return True
-            elif matrix[i][j] < target:
+            if matrix[i][j] < target:
                 lt = mid + 1
             else:
                 rt = mid - 1

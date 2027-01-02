@@ -15,7 +15,7 @@ class Solution:
         # If it doesn't wrap then the max-subarray will be in the regular array.
         # If it wraps then the min-subarray will be in the regular array.
 
-        # Approach 1: Tabulation (space optimized)
+        # Approach 1: Tabulation (space optimized) - Kadane's Algorithm
         # Time: O(n)
         # Space: O(1)
         cur_max = maximum = nums[0]

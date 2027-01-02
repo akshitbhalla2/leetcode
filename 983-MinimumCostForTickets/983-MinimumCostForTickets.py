@@ -2,17 +2,17 @@
 # from bisect import bisect_left
 
 def bisect_left(nums, target, lo=0):
-    left, right = lo, len(nums)
+    lt, rt = lo, len(nums)
 
-    while left < right:
-        mid = (left + right) // 2
+    while lt < rt:
+        mid = (lt + rt) // 2
 
         if nums[mid] < target:
-            left = mid + 1
+            lt = mid + 1
         else:
-            right = mid
+            rt = mid
 
-    return left
+    return lt
 
 
 class Solution:

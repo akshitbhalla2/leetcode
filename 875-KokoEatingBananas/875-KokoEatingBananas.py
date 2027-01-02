@@ -1,4 +1,4 @@
-# Last updated: 11/27/2026, 3:38:38 AM
+# Last updated: 1/1/2027, 5:48:53 PM
 import math
 
 class Solution:
@@ -9,7 +9,7 @@ class Solution:
         lt = 1
         rt = max(piles)
 
-        while lt <= rt:
+        while lt < rt:
             mid = (lt + rt) // 2
 
             total = 0
@@ -17,7 +17,7 @@ class Solution:
                 total += math.ceil(pile / mid)
 
             if total <= h:
-                rt = mid - 1
+                rt = mid
             else:
                 lt = mid + 1
 

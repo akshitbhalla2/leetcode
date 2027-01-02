@@ -10,7 +10,7 @@ class Solution:
         # Starting fresh is better when the previous window's sum is negative.
         # Therefore, dp[i] = max(nums[i], dp[i - 1] + nums[i]) with base case dp[0] = nums[0]
 
-        # Approach 1: Tabulation (space optimized)
+        # Approach 1: Tabulation (space optimized) - Kadane's Algorithm
         # Time: O(n)
         # Space: O(1)
         current = maximum = nums[0]
@@ -21,7 +21,7 @@ class Solution:
 
         return maximum
 
-        # # Approach 2: Kadane's algorithm with subarray reconstruction
+        # # With subarray reconstruction
         # # Time: O(n)
         # # Space: O(n) for the returned slice; O(1) auxiliary
         # current = maximum = nums[0]
@@ -41,6 +41,22 @@ class Solution:
         #         best_end = i
 
         # return nums[best_start:best_end + 1]
+
+
+        # # Approach 2: Memoization
+        # # Time: O(n)
+        # # Space: O(n) for the memo; O(1) recursion stack
+        # # Indices are evaluated in order, so recursion reaches at most one earlier index.
+        # memo = {}
+
+        # def dfs(i):
+        #     if i == 0:
+        #         return nums[0]
+        #     if i not in memo:
+        #         memo[i] = max(nums[i], nums[i] + dfs(i - 1))
+        #     return memo[i]
+
+        # return max(dfs(i) for i in range(len(nums)))
 
 
         # # Approach 3: Divide and conquer
@@ -74,7 +90,7 @@ class Solution:
         # return dfs(0, len(nums) - 1)
 
 
-        # # Approach 4: Divide and conquer with subarray reconstruction
+        # # With subarray reconstruction
         # # Time: O(n log n)
         # # Space: O(log n) recursion stack, plus O(n) for the returned slice
         # def dfs(left, right):
@@ -115,22 +131,7 @@ class Solution:
         # return nums[start:end + 1]
 
 
-        # # Approach 5: Memoization
-        # # Time: O(n)
-        # # Space: O(n) for the memo; O(1) recursion stack
-        # # Indices are evaluated in order, so recursion reaches at most one earlier index.
-        # memo = {}
-
-        # def dfs(i):
-        #     if i == 0:
-        #         return nums[0]
-        #     if i not in memo:
-        #         memo[i] = max(nums[i], nums[i] + dfs(i - 1))
-        #     return memo[i]
-
-        # return max(dfs(i) for i in range(len(nums)))
-
-        # Approach 6: Segment tree storing sums and maximum prefixes, suffixes,
+        # Approach 4: Segment tree storing sums and maximum prefixes, suffixes,
         # and subarrays. Useful when point updates or range queries are added.
         # Time: O(n) build; O(log n) per point update or subarray query
         # Space: O(n)

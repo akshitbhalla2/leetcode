@@ -11,7 +11,7 @@ class Solution:
 
             if nums[mid] == target:
                 return mid
-            elif nums[mid] < target:
+            if nums[mid] < target:
                 lt = mid + 1
             else:
                 rt = mid - 1

@@ -4,15 +4,15 @@
 
 class Solution:
     def firstBadVersion(self, n: int) -> int:
-        lo, hi = 1, n
+        lt, rt = 1, n
 
-        while lo < hi:
-            mid = (lo + hi) // 2
+        while lt < rt:
+            mid = (lt + rt) // 2
             if isBadVersion(mid):
-                hi = mid
+                rt = mid
             else:
-                lo = mid + 1
+                lt = mid + 1
 
         # Time: O(log n)
         # Space: O(1)
-        return lo
+        return lt

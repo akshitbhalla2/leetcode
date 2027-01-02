@@ -20,7 +20,7 @@ class Solution:
 
             if result == 0:
                 return mid
-            elif result == 1:
+            if result == 1:
                 lt = mid + 1
             else:
                 rt = mid - 1
